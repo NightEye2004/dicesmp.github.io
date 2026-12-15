@@ -1,0 +1,548 @@
+{
+ "set-starlight": {
+  "wing": {
+   "model": "models/set-starlight/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 198
+  },
+  "sword": {
+   "model": "models/set-starlight/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 232
+  }
+ },
+ "set-voidtech": {
+  "wing": {
+   "model": "models/set-voidtech/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 178
+  },
+  "sword": {
+   "model": "models/set-voidtech/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 170
+  }
+ },
+ "set-demon-lord": {
+  "wing": {
+   "model": "models/set-demon-lord/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 280
+  },
+  "sword": {
+   "model": "models/set-demon-lord/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 266
+  }
+ },
+ "set-radiance": {
+  "wing": {
+   "model": "models/set-radiance/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 108
+  },
+  "sword": {
+   "model": "models/set-radiance/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 230
+  }
+ },
+ "set-cardael": {
+  "wing": {
+   "model": "models/set-cardael/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 90
+  },
+  "sword": {
+   "model": "models/set-cardael/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 268
+  }
+ },
+ "set-loki": {
+  "backpack": {
+   "model": "models/set-loki/backpack.json",
+   "sourceFile": "backpack.json",
+   "faces": 74
+  },
+  "sword": {
+   "model": "models/set-loki/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 146
+  }
+ },
+ "set-mariposa-requiem": {
+  "wing": {
+   "model": "models/set-mariposa-requiem/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 156
+  },
+  "hat": {
+   "model": "models/set-mariposa-requiem/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 54
+  },
+  "sword": {
+   "model": "models/set-mariposa-requiem/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 360
+  }
+ },
+ "set-luxentura-zeraphylex": {
+  "wing": {
+   "model": "models/set-luxentura-zeraphylex/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 1080
+  },
+  "hat": {
+   "model": "models/set-luxentura-zeraphylex/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 336
+  },
+  "sword": {
+   "model": "models/set-luxentura-zeraphylex/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 612
+  }
+ },
+ "set-phoenix-mecha-sovereign": {
+  "wing": {
+   "model": "models/set-phoenix-mecha-sovereign/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 816
+  },
+  "hat": {
+   "model": "models/set-phoenix-mecha-sovereign/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 770
+  },
+  "sword": {
+   "model": "models/set-phoenix-mecha-sovereign/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 302
+  }
+ },
+ "set-darkflame": {
+  "wing": {
+   "model": "models/set-darkflame/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 614
+  },
+  "sword": {
+   "model": "models/set-darkflame/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 414
+  }
+ },
+ "set-voidfang-paragon": {
+  "wing": {
+   "model": "models/set-voidfang-paragon/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 534
+  },
+  "hat": {
+   "model": "models/set-voidfang-paragon/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 24
+  },
+  "sword": {
+   "model": "models/set-voidfang-paragon/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 480
+  }
+ },
+ "set-valentine": {
+  "wing": {
+   "model": "models/set-valentine/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 26
+  },
+  "sword": {
+   "model": "models/set-valentine/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 72
+  }
+ },
+ "set-pi-ata-party": {
+  "wing": {
+   "model": "models/set-pi-ata-party/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 222
+  },
+  "sword": {
+   "model": "models/set-pi-ata-party/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 125
+  }
+ },
+ "set-aetherburn": {
+  "wing": {
+   "model": "models/set-aetherburn/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 182
+  },
+  "sword": {
+   "model": "models/set-aetherburn/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 198
+  }
+ },
+ "set-oni-no-noroi": {
+  "wing": {
+   "model": "models/set-oni-no-noroi/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 470
+  },
+  "hat": {
+   "model": "models/set-oni-no-noroi/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 180
+  },
+  "sword": {
+   "model": "models/set-oni-no-noroi/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 246
+  }
+ },
+ "set-frostfang-mecha-imperium": {
+  "wing": {
+   "model": "models/set-frostfang-mecha-imperium/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 228
+  },
+  "hat": {
+   "model": "models/set-frostfang-mecha-imperium/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 270
+  },
+  "sword": {
+   "model": "models/set-frostfang-mecha-imperium/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 744
+  }
+ },
+ "set-celestial-fox-arsenal": {
+  "wing": {
+   "model": "models/set-celestial-fox-arsenal/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 246
+  },
+  "hat": {
+   "model": "models/set-celestial-fox-arsenal/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 42
+  },
+  "sword": {
+   "model": "models/set-celestial-fox-arsenal/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 1242
+  }
+ },
+ "set-moonveil-fairy": {
+  "wing": {
+   "model": "models/set-moonveil-fairy/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 246
+  },
+  "hat": {
+   "model": "models/set-moonveil-fairy/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 216
+  },
+  "sword": {
+   "model": "models/set-moonveil-fairy/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 246
+  }
+ },
+ "set-crystalline-core": {
+  "wing": {
+   "model": "models/set-crystalline-core/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 738
+  },
+  "hat": {
+   "model": "models/set-crystalline-core/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 312
+  },
+  "sword": {
+   "model": "models/set-crystalline-core/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 354
+  }
+ },
+ "set-optimus-awakens": {
+  "wing": {
+   "model": "models/set-optimus-awakens/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 732
+  },
+  "hat": {
+   "model": "models/set-optimus-awakens/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 390
+  },
+  "sword": {
+   "model": "models/set-optimus-awakens/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 534
+  }
+ },
+ "set-malevolent-shrine": {
+  "hat": {
+   "model": "models/set-malevolent-shrine/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 86
+  },
+  "backpack": {
+   "model": "models/set-malevolent-shrine/backpack.json",
+   "sourceFile": "backpack.json",
+   "faces": 214
+  },
+  "sword": {
+   "model": "models/set-malevolent-shrine/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 288
+  }
+ },
+ "set-halloween-candlelight": {
+  "wing": {
+   "model": "models/set-halloween-candlelight/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 174
+  },
+  "sword": {
+   "model": "models/set-halloween-candlelight/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 468
+  }
+ },
+ "set-asura": {
+  "wing": {
+   "model": "models/set-asura/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 306
+  },
+  "sword": {
+   "model": "models/set-asura/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 276
+  }
+ },
+ "set-bloodrose-vampire": {
+  "wing": {
+   "model": "models/set-bloodrose-vampire/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 210
+  },
+  "hat": {
+   "model": "models/set-bloodrose-vampire/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 120
+  },
+  "sword": {
+   "model": "models/set-bloodrose-vampire/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 180
+  }
+ },
+ "set-chronicles": {
+  "wing": {
+   "model": "models/set-chronicles/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 240
+  },
+  "sword": {
+   "model": "models/set-chronicles/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 468
+  }
+ },
+ "set-cosmo": {
+  "wing": {
+   "model": "models/set-cosmo/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 84
+  },
+  "sword": {
+   "model": "models/set-cosmo/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 194
+  }
+ },
+ "set-eagle-ascendant": {
+  "wing": {
+   "model": "models/set-eagle-ascendant/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 216
+  },
+  "hat": {
+   "model": "models/set-eagle-ascendant/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 120
+  },
+  "sword": {
+   "model": "models/set-eagle-ascendant/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 330
+  }
+ },
+ "set-eternal-bones": {
+  "wing": {
+   "model": "models/set-eternal-bones/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 458
+  },
+  "sword": {
+   "model": "models/set-eternal-bones/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 434
+  }
+ },
+ "set-furnace-gearworks": {
+  "wing": {
+   "model": "models/set-furnace-gearworks/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 260
+  },
+  "sword": {
+   "model": "models/set-furnace-gearworks/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 294
+  }
+ },
+ "set-golden-christmas": {
+  "wing": {
+   "model": "models/set-golden-christmas/wing.json",
+   "sourceFile": "gold_wings.json",
+   "faces": 172
+  },
+  "hat": {
+   "model": "models/set-golden-christmas/hat.json",
+   "sourceFile": "gold_hat.json",
+   "faces": 72
+  },
+  "sword": {
+   "model": "models/set-golden-christmas/sword.json",
+   "sourceFile": "gold_sword.json",
+   "faces": 138
+  }
+ },
+ "set-magic-paw": {
+  "wing": {
+   "model": "models/set-magic-paw/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 184
+  },
+  "sword": {
+   "model": "models/set-magic-paw/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 233
+  }
+ },
+ "set-moondark": {
+  "wing": {
+   "model": "models/set-moondark/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 136
+  },
+  "sword": {
+   "model": "models/set-moondark/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 278
+  }
+ },
+ "set-soul-skull": {
+  "wing": {
+   "model": "models/set-soul-skull/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 194
+  },
+  "sword": {
+   "model": "models/set-soul-skull/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 270
+  }
+ },
+ "set-thunderbolt": {
+  "wing": {
+   "model": "models/set-thunderbolt/wing.json",
+   "sourceFile": "wings.json",
+   "faces": 252
+  },
+  "sword": {
+   "model": "models/set-thunderbolt/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 184
+  }
+ },
+ "set-unicorn-cosmetics": {
+  "hat": {
+   "model": "models/set-unicorn-cosmetics/hat.json",
+   "sourceFile": "unicorn_hat.json",
+   "faces": 282
+  },
+  "backpack": {
+   "model": "models/set-unicorn-cosmetics/backpack.json",
+   "sourceFile": "unicorn_backpack.json",
+   "faces": 138
+  },
+  "balloon": {
+   "model": "models/set-unicorn-cosmetics/balloon.json",
+   "sourceFile": "unicorn_balloon.json",
+   "faces": 198
+  }
+ },
+ "set-abyssal-knight": {
+  "wing": {
+   "model": "models/set-abyssal-knight/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 132
+  },
+  "hat": {
+   "model": "models/set-abyssal-knight/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 86
+  },
+  "sword": {
+   "model": "models/set-abyssal-knight/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 352
+  }
+ },
+ "set-frostbite": {
+  "wing": {
+   "model": "models/set-frostbite/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 414
+  },
+  "hat": {
+   "model": "models/set-frostbite/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 84
+  },
+  "sword": {
+   "model": "models/set-frostbite/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 366
+  }
+ },
+ "set-parasitic-roots": {
+  "wing": {
+   "model": "models/set-parasitic-roots/wing.json",
+   "sourceFile": "wing.json",
+   "faces": 414
+  },
+  "hat": {
+   "model": "models/set-parasitic-roots/hat.json",
+   "sourceFile": "hat.json",
+   "faces": 228
+  },
+  "sword": {
+   "model": "models/set-parasitic-roots/sword.json",
+   "sourceFile": "sword.json",
+   "faces": 264
+  }
+ }
+}

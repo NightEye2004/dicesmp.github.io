@@ -1,0 +1,34 @@
+# DiceSMP website — GitHub Pages deployment exclusions.
+# Everything not listed here is part of the published site (see
+# docs/wardrobe-integration.md). Keep private/local-only material out of
+# the Pages repo:
+
+# Personal test skin used during Skin Studio testing (never deploy)
+velrix.png
+
+# Source Nexo resource-pack assets — the site ships only the converted
+# browser-ready copies under viewer-assets/
+Server Nexo/
+
+# Cloudflare Wrangler local state + secrets (worker/.dev.vars is local-only;
+# production secrets live in `wrangler secret`, never in files)
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# Dependencies / build artifacts
+node_modules/
+
+# Tooling artifacts
+.openchamber/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp
