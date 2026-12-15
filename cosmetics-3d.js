@@ -188,20 +188,31 @@
 
   // UV regions in a 64x64 skin. Face directions use MC naming:
   // east=+x (character left when facing +z), west=-x, south=+z (front), north=-z (back).
-  function skinRegions(armW) {
+  function skinRegions(armW, mirrorLeftArm) {
     const a = armW;
-    return {
+    const regions = {
       head: { east: [16, 8, 8, 8], west: [0, 8, 8, 8], up: [8, 0, 8, 8], down: [16, 0, 8, 8], south: [8, 8, 8, 8], north: [24, 8, 8, 8] },
       headOuter: { east: [48, 8, 8, 8], west: [32, 8, 8, 8], up: [40, 0, 8, 8], down: [48, 0, 8, 8], south: [40, 8, 8, 8], north: [56, 8, 8, 8] },
       torso: { east: [28, 20, 4, 12], west: [16, 20, 4, 12], up: [20, 16, 8, 4], down: [28, 16, 8, 4], south: [20, 20, 8, 12], north: [32, 20, 8, 12] },
       torsoOuter: { east: [28, 36, 4, 12], west: [16, 36, 4, 12], up: [20, 32, 8, 4], down: [28, 32, 8, 4], south: [20, 36, 8, 12], north: [32, 36, 8, 12] },
       armR: { east: [48, 20, a, 12], west: [40, 20, a, 12], up: [44, 16, a, 4], down: [48, 16, a, 4], south: [44, 20, a, 12], north: [52, 20, a, 12] },
       armROuter: { east: [48, 36, a, 12], west: [40, 36, a, 12], up: [44, 32, a, 4], down: [48, 32, a, 4], south: [44, 36, a, 12], north: [52, 36, a, 12] },
-      armL: { east: [52, 52, a, 12], west: [44, 52, a, 12], up: [48, 48, a, 4], down: [52, 48, a, 4], south: [48, 52, a, 12], north: [56, 52, a, 12] },
+      armL: { east: [52, 52, a, 12], west: [44, 52, a, 12], up: [36, 48, a, 4], down: [40, 48, a, 4], south: [48, 52, a, 12], north: [56, 52, a, 12] },
       legR: { east: [12, 20, 4, 12], west: [4, 20, 4, 12], up: [8, 16, 4, 4], down: [12, 16, 4, 4], south: [8, 20, 4, 12], north: [16, 20, 4, 12] },
       legROuter: { east: [12, 36, 4, 12], west: [4, 36, 4, 12], up: [8, 32, 4, 4], down: [12, 32, 4, 4], south: [8, 36, 4, 12], north: [16, 36, 4, 12] },
       legL: { east: [28, 52, 4, 12], west: [20, 52, 4, 12], up: [24, 48, 4, 4], down: [28, 48, 4, 4], south: [24, 52, 4, 12], north: [32, 52, 4, 12] },
     };
+    if (mirrorLeftArm) {
+      // Legacy/mirrored skins: left arm is blank in the file — sample the
+      // right arm's regions flipped (negative UV width flips sampling).
+      const flip = (r) => [r[0] + r[2], r[1], -r[2], r[3]];
+      regions.armL = {
+        east: flip(regions.armR.west), west: flip(regions.armR.east),
+        south: flip(regions.armR.south), north: flip(regions.armR.north),
+        up: flip(regions.armR.up), down: flip(regions.armR.down),
+      };
+    }
+    return regions;
   }
 
   function skinBoxElements(from, to, regions, texScale) {
@@ -245,6 +256,7 @@
       this.onReady = options.onReady || null;
       this.ready = false;
       this.skinImage = null;
+      this.mirrorLeftArm = false;
       this.model = 'classic';
       this.cosmeticGroups = [];
       this.disposed = false;
@@ -318,7 +330,7 @@
         this.charGroup.traverse((o) => { if (o.geometry) o.geometry.dispose(); });
       }
       const armW = this.model === 'slim' ? 3 : 4;
-      const R = skinRegions(armW);
+      const R = skinRegions(armW, this.mirrorLeftArm);
       const texScale = this.skinTexScale || 1;
       const skinMat = new THREE.MeshLambertMaterial({ map: this.currentSkinTexture(), alphaTest: 0.5, transparent: true });
       this.skinMaterial = skinMat;
@@ -386,8 +398,9 @@
       return this.defaultSkinTexture;
     }
 
-    setSkinImage(img) {
+    setSkinImage(img, mirrorLeftArm) {
       this.skinImage = img;
+      this.mirrorLeftArm = !!mirrorLeftArm;
       const old = this.skinTexture;
       const tex = new THREE.Texture(img);
       tex.colorSpace = THREE.SRGBColorSpace;
@@ -623,6 +636,7 @@
   let skinViewerPromise = null;
   let skin3dActive = false;
   let pendingSkinImage = null;
+  let pendingMirrorLeftArm = false;
 
   async function ensureSkinViewer() {
     if (!skinStage3d) return null;
@@ -632,7 +646,7 @@
         skinViewer = v;
         observeVisibility(v, skinStage3d);
         await v.init();
-        if (pendingSkinImage) v.setSkinImage(pendingSkinImage);
+        if (pendingSkinImage) v.setSkinImage(pendingSkinImage, pendingMirrorLeftArm);
         const sel = document.getElementById('skin-model-select');
         if (sel) v.setModel(sel.value);
         v.setVisible(skin3dActive);
@@ -644,7 +658,8 @@
 
   window.addEventListener('dice:skin-image', (e) => {
     pendingSkinImage = e.detail && e.detail.image ? e.detail.image : null;
-    if (skinViewer && pendingSkinImage) skinViewer.setSkinImage(pendingSkinImage);
+    pendingMirrorLeftArm = !!(e.detail && e.detail.mirrorLeftArm);
+    if (skinViewer && pendingSkinImage) skinViewer.setSkinImage(pendingSkinImage, pendingMirrorLeftArm);
     // cosmetics.js re-shows its 2D canvas on every skin load; while the 3D
     // preview is active it must stay hidden so the two don't overlap.
     if (skin3dActive) {
@@ -668,7 +683,7 @@
       const viewer = await ensureSkinViewer();
       if (viewer) {
         viewer.setVisible(true);
-        if (pendingSkinImage) viewer.setSkinImage(pendingSkinImage);
+        if (pendingSkinImage) viewer.setSkinImage(pendingSkinImage, pendingMirrorLeftArm);
         viewer.setView('front');
       }
     } else if (skinViewer) {

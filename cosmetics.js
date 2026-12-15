@@ -625,7 +625,7 @@
     hat: { right: [32, 8, 8, 8], front: [40, 8, 8, 8], left: [48, 8, 8, 8], back: [56, 8, 8, 8] },
     torso: { right: [16, 20, 4, 12], front: [20, 20, 8, 12], left: [28, 20, 4, 12], back: [32, 20, 8, 12] },
     armR: { right: [40, 20, 4, 12], front: [44, 20, 4, 12], left: [48, 20, 4, 12], back: [52, 20, 4, 12] },
-    armL: { right: [44, 52, 4, 12], front: [48, 52, 4, 12], left: [52, 52, 4, 12], back: [56, 52, 4, 12] },
+    armL: { right: [44, 52, 4, 12], front: [48, 52, 4, 12], left: [52, 52, 4, 12], back: [56, 52, 4, 12] }, // top/bottom: [36,48]/[40,48]
     legR: { right: [4, 20, 4, 12], front: [8, 20, 4, 12], left: [12, 20, 4, 12], back: [16, 20, 4, 12] },
     legL: { right: [20, 52, 4, 12], front: [24, 52, 4, 12], left: [28, 52, 4, 12], back: [32, 52, 4, 12] },
   };
@@ -651,6 +651,22 @@
     const oy = 36;
     // Slim (Alex) arm UV regions are 3px wide at the same layout offsets.
     const armRegion = (base, f) => (slim ? [base[f][0], base[f][1], 3, base[f][3]] : base[f]);
+    // Mirrored left arm (see detectMirrorLeftArm): sample the right arm's
+    // regions, horizontally flipped. Outer faces swap sides under mirroring.
+    const armLRegion = (f) => {
+      if (!mirrorLeftArm) return armRegion(UV.armL, f);
+      const srcMap = { front: 'front', back: 'back', left: 'right', right: 'left' };
+      return armRegion(UV.armR, srcMap[f] || f);
+    };
+    const drawArmL = (f, dx, dy, dw, dh) => {
+      const r = armLRegion(f);
+      if (!mirrorLeftArm) { drawPart(ctx, skinImage, r, dx, dy, dw, dh, scale); return; }
+      ctx.save();
+      ctx.translate(dx + dw, dy);
+      ctx.scale(-1, 1);
+      try { ctx.drawImage(skinImage, r[0] * scale, r[1] * scale, r[2] * scale, r[3] * scale, 0, 0, dw, dh); } catch (e) { /* skip */ }
+      ctx.restore();
+    };
 
     const face = skinView === 'back' ? 'back' : skinView;
     const isSide = skinView === 'left' || skinView === 'right';
@@ -666,7 +682,7 @@
       drawPart(ctx, skinImage, UV.torso[f], torsoX, oy + 8 * U, 8 * U, 12 * U, scale);
       // arms (outer edges aligned with the torso block)
       drawPart(ctx, skinImage, armRegion(UV.armR, f), ox, oy + 8 * U, armW * U, 12 * U, scale);
-      drawPart(ctx, skinImage, armRegion(UV.armL, f), ox + (totalW - armW) * U, oy + 8 * U, armW * U, 12 * U, scale);
+      drawArmL(f, ox + (totalW - armW) * U, oy + 8 * U, armW * U, 12 * U);
       // head + hat
       drawPart(ctx, skinImage, UV.head[f], torsoX, oy + 0 * U, 8 * U, 8 * U, scale);
       drawPart(ctx, skinImage, UV.hat[f], torsoX, oy + 0 * U, 8 * U, 8 * U, scale);
@@ -674,11 +690,11 @@
       const f = sideFace;
       const torsoX = ox + (slim ? 5 : 6) * U;
       const nearLeg = f === 'left' ? UV.legL : UV.legR;
-      const nearArm = f === 'left' ? UV.armL : UV.armR;
       // profile: near leg/arm in front, torso side behind them
       drawPart(ctx, skinImage, nearLeg[f], torsoX, oy + 20 * U, 4 * U, 12 * U, scale);
       drawPart(ctx, skinImage, UV.torso[f], torsoX, oy + 8 * U, 4 * U, 12 * U, scale);
-      drawPart(ctx, skinImage, armRegion(nearArm, f), torsoX, oy + 8 * U, armW * U, 12 * U, scale);
+      if (f === 'left') drawArmL(f, torsoX, oy + 8 * U, armW * U, 12 * U);
+      else drawPart(ctx, skinImage, armRegion(UV.armR, f), torsoX, oy + 8 * U, armW * U, 12 * U, scale);
       drawPart(ctx, skinImage, UV.head[f], torsoX + (slim ? -2 : -2) * U, oy + 0 * U, 8 * U, 8 * U, scale);
       drawPart(ctx, skinImage, UV.hat[f], torsoX + (slim ? -2 : -2) * U, oy + 0 * U, 8 * U, 8 * U, scale);
     }
@@ -734,8 +750,33 @@
     if (skinCanvas) skinCanvas.hidden = flatMode;
   });
 
+  // Some skins leave the left arm (or leg) blank, expecting mirroring
+  // (legacy 64x32-style exports). Detect an essentially-empty left-arm
+  // front region next to a painted right arm, and mirror the right arm
+  // onto the left in previews instead of showing an invisible arm.
+  let mirrorLeftArm = false;
+  function detectMirrorLeftArm(img) {
+    try {
+      const s = (img.naturalWidth || 64) / 64;
+      const c = document.createElement('canvas');
+      c.width = img.naturalWidth; c.height = img.naturalHeight;
+      const g = c.getContext('2d', { willReadFrequently: true });
+      g.drawImage(img, 0, 0);
+      const coverage = (x, y, w, h) => {
+        const data = g.getImageData(Math.round(x * s), Math.round(y * s), Math.round(w * s), Math.round(h * s)).data;
+        let opaque = 0;
+        for (let i = 3; i < data.length; i += 4) if (data[i] > 10) opaque++;
+        return opaque / (data.length / 4);
+      };
+      const leftFront = coverage(48, 52, 4, 12);
+      const rightFront = coverage(44, 20, 4, 12);
+      return leftFront < 0.1 && rightFront > 0.5;
+    } catch (e) { return false; }
+  }
+
   function setSkinImage(img, label, dataUrl) {
     skinImage = img;
+    mirrorLeftArm = detectMirrorLeftArm(img);
     skinFileData = dataUrl ? { name: label, dataUrl } : null;
     if (skinFile) skinFile.textContent = label;
     if (skinEmpty) skinEmpty.hidden = true;
@@ -746,7 +787,7 @@
     syncSkinApplyState();
     // Let the 3D viewer (module) wear this skin locally (preview only —
     // applying still goes through the wardrobe API in the handler below).
-    window.dispatchEvent(new CustomEvent('dice:skin-image', { detail: { image: img } }));
+    window.dispatchEvent(new CustomEvent('dice:skin-image', { detail: { image: img, mirrorLeftArm } }));
   }
 
   function validateAndLoad(file) {
