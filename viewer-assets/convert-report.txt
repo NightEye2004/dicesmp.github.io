@@ -39,4 +39,4 @@ set-frostbite: items=19 unsupported=0 modelsInPack=32
 set-parasitic-roots: items=20 unsupported=0 modelsInPack=32
 set-steampunk: NO PACK FOLDER
 
-TOTAL registry items: 610 | unsupported catalogue names: 232 | textures copied: 535
+TOTAL registry items: 610 | unsupported catalogue names: 232 | textures copied: 535 | animated textures cropped to frame 0: 152

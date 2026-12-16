@@ -65,15 +65,24 @@
     west: [-1, 0, 0], up: [0, 1, 0], down: [0, -1, 0],
   };
 
+  // Minecraft face rotation turns the texture clockwise in 90° steps.
+  // Pairs are in face-corner order [BL, BR, TR, TL].
   function rotateUvPairs(pairs, rotation) {
     let steps = ((Math.round((rotation || 0) / 90) % 4) + 4) % 4;
     let out = pairs;
-    while (steps-- > 0) out = [out[3], out[0], out[1], out[2]];
+    while (steps-- > 0) out = [out[1], out[2], out[3], out[0]];
     return out;
   }
 
+  // Minecraft model UVs are always in a fixed 0–16 space relative to the
+  // whole texture image, regardless of PNG resolution or Blockbench's
+  // `texture_size` editor hint. Converter output uses the same basis.
+  const MC_UV_SPACE = 16;
+
   // Build one BufferGeometry for all faces using a single texture key.
-  function buildFacesGeometry(elements, textureKeyOf, texW, texH) {
+  // Model geometry uses Minecraft's fixed 0–16 UV space (default); character
+  // skin boxes pass their 64/128-pixel UV space explicitly.
+  function buildFacesGeometry(elements, textureKeyOf, texW = MC_UV_SPACE, texH = MC_UV_SPACE) {
     const positions = [], normals = [], uvs = [], indices = [];
     let vBase = 0;
     for (const el of elements) {
@@ -137,12 +146,11 @@
     const res = await fetch(modelUrl);
     if (!res.ok) throw new Error(`Model missing: ${entry.model}`);
     const model = await res.json();
-    const [texW, texH] = model.textureSize || [16, 16];
     const group = new THREE.Group();
     for (const [key, rel] of Object.entries(model.textures)) {
       const keyOf = (face) => face.texture;
       keyOf.__key = key;
-      const geo = buildFacesGeometry(model.elements, keyOf, texW, texH);
+      const geo = buildFacesGeometry(model.elements, keyOf);
       if (!geo) continue;
       const mat = new THREE.MeshLambertMaterial({
         map: loadTexture(new URL(rel, BASE).href),

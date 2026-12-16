@@ -21,6 +21,11 @@ Run from the repository root:  python tools/convert-viewer-assets.py
 import json, pathlib, shutil, re
 from collections import defaultdict
 
+try:
+    from PIL import Image
+except ImportError:  # only needed when cropping animated textures
+    Image = None
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "Server Nexo" / "assets"
 OUT = ROOT / "viewer-assets"
@@ -126,6 +131,55 @@ def resolve_tex_ref(ref, textures, depth=0):
     return ref
 
 copied = {}
+animated_cropped = set()
+
+def animation_frame0_box(src):
+    """Return the crop box for an animated texture's first frame, else None.
+
+    Minecraft animated PNGs are vertical strips of square frames (or frames of
+    the size declared in the sibling <name>.png.mcmeta `animation` object).
+    The browser viewer renders static textures, so one complete frame must be
+    emitted rather than the whole strip. Source files are never modified.
+    """
+    meta_path = src.with_name(src.name + ".mcmeta")
+    if not meta_path.exists():
+        return None
+    try:
+        meta = json.loads(meta_path.read_text(encoding="utf-8-sig"))
+    except Exception:
+        return None
+    anim = meta.get("animation") if isinstance(meta, dict) else None
+    if not isinstance(anim, dict):
+        return None
+    if Image is None:
+        raise RuntimeError("Pillow is required to crop animated texture " + str(src))
+    with Image.open(src) as im:
+        w, h = im.size
+    fw = anim.get("width", w)
+    fh = anim.get("height", fw)
+    if not isinstance(fw, int) or fw <= 0:
+        fw = w
+    if not isinstance(fh, int) or fh <= 0:
+        fh = fw
+    if fw != w:
+        # Not a full-width vertical strip; leave as-is rather than guess.
+        return None
+    if fh <= 0 or h < fh or h % fh != 0:
+        return None
+    frames = anim.get("frames")
+    idx = 0
+    if isinstance(frames, list) and frames:
+        first = frames[0]
+        if isinstance(first, int):
+            idx = first
+        elif isinstance(first, dict) and isinstance(first.get("index"), int):
+            idx = first["index"]
+    total = h // fh
+    idx = max(0, min(idx, total - 1))
+    if total == 1 and idx == 0:
+        return None  # single-frame sheet: copying the PNG unchanged is exact
+    return (0, idx * fh, fw, (idx + 1) * fh)
+
 def copy_texture(ns, path):
     key = (ns, path)
     if key in copied: return copied[key]
@@ -133,7 +187,13 @@ def copy_texture(ns, path):
     if not src.exists(): return None
     dst = TEX_OUT / ns / (path + ".png")
     dst.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(src, dst)
+    frame = animation_frame0_box(src)
+    if frame:
+        with Image.open(src) as im:
+            im.crop(frame).save(dst)
+        animated_cropped.add(key)
+    else:
+        shutil.copyfile(src, dst)
     rel = f"textures/{ns}/{path}.png"
     copied[key] = rel
     return rel
@@ -285,7 +345,12 @@ for sid, (ns, sub) in PACKS.items():
             unmatched.extend(aliases.get(canon, [label])); continue
         item_key = f"{sid}:{canon}"
         odir = MODELS_OUT / sid; odir.mkdir(parents=True, exist_ok=True)
-        out_model = {"textureSize": model.get("texture_size") or [16, 16], "textures": used,
+        # Minecraft model UVs are always in 0-16 space relative to the full
+        # texture, whatever the image resolution. Blockbench's `texture_size`
+        # is editor metadata (some sets declare 48, 64, ... while still using
+        # 0-16 UVs); forwarding it made the viewer divide UVs by that value
+        # and sample only a corner of each texture. Always emit the UV basis.
+        out_model = {"textureSize": [16, 16], "textures": used,
                      "elements": out_elements, "source": f"{ns}:{subp}/{fn}"}
         (odir / f"{canon}.json").write_text(json.dumps(out_model), encoding="utf-8")
         item = {"key": item_key, "slot": slot, "label": label, "model": f"models/{sid}/{canon}.json", "sourceFile": fn}
@@ -339,6 +404,6 @@ html_text = html_text[:pm.start(2)] + new_json + html_text[pm.end(2):]
 cos_html.write_text(html_text, encoding="utf-8")
 total_items = sum(len(v["items"]) for v in manifest["sets"].values())
 total_unsupported = sum(len(v["unsupported"]) for v in manifest["sets"].values())
-report.append(f"\nTOTAL registry items: {total_items} | unsupported catalogue names: {total_unsupported} | textures copied: {len(copied)}")
+report.append(f"\nTOTAL registry items: {total_items} | unsupported catalogue names: {total_unsupported} | textures copied: {len(copied)} | animated textures cropped to frame 0: {len(animated_cropped)}")
 (OUT / "convert-report.txt").write_text("\n".join(report), encoding="utf-8")
 print("\n".join(report[-3:]))
