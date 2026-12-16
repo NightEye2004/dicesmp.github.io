@@ -58,8 +58,26 @@
   }
   const state = {
     apiOnline: null, // null = checking, true/false once known
-    user: null,      // { username, equippedCosmetic, entitlements, hasSkin }
+    user: null,      // { username, equippedCosmetic, wardrobe, entitlements, hasSkin }
+    wardrobe: {},    // slot -> itemKey (item-level equipment, website-only)
   };
+
+  const SLOT_LABELS = {
+    head: 'Head', chest: 'Chest', legs: 'Legs', feet: 'Feet',
+    back: 'Back', mainhand: 'Main hand', offhand: 'Off hand', balloon: 'Balloon',
+  };
+  const ITEM_BY_KEY = new Map();
+  const PACK_ITEMS = new Map();
+  COSMETICS.forEach((cosmetic) => {
+    const list = cosmetic.items || [];
+    PACK_ITEMS.set(cosmetic.id, list);
+    list.forEach((item) => ITEM_BY_KEY.set(item.key, { ...item, setId: cosmetic.id, category: cosmetic.category }));
+  });
+
+  function setWardrobe(wardrobe) {
+    state.wardrobe = wardrobe || {};
+    window.dispatchEvent(new CustomEvent('dice:wardrobe-change', { detail: { wardrobe: state.wardrobe } }));
+  }
   let dialogItem = null; // cosmetic currently shown in the detail dialog
 
   async function apiFetch(path, options = {}) {
@@ -78,6 +96,7 @@
       if (!res.ok) {
         const err = new Error((data && data.error) || `Request failed (${res.status})`);
         err.status = res.status;
+        err.data = data;
         throw err;
       }
       return data;
@@ -191,49 +210,119 @@
     return item ? item.title : null;
   }
 
+  // A set can contain many weapons but only one item per slot can be worn.
+  // Pack equip uses one deterministic representative per slot; keep this in
+  // sync with packTargets() in worker/src/index.js.
+  function primaryPackItems(setId) {
+    const items = PACK_ITEMS.get(setId) || [];
+    const pick = (slot, preferredStem) => {
+      const inSlot = items.filter((i) => i.slot === slot);
+      if (!inSlot.length) return null;
+      if (preferredStem) {
+        const hit = inSlot.find((i) => i.key.split(':')[1] === preferredStem);
+        if (hit) return hit;
+      }
+      return inSlot[0];
+    };
+    const preferred = { back: 'wings', mainhand: 'sword', offhand: 'shield' };
+    return ['back', 'head', 'mainhand', 'offhand', 'balloon']
+      .map((slot) => pick(slot, preferred[slot]))
+      .filter(Boolean);
+  }
+
+  function packItemsEquippedCount(setId) {
+    return primaryPackItems(setId).filter((i) => state.wardrobe[i.slot] === i.key).length;
+  }
+
   function refreshEquipUI() {
-    const equippedId = state.user ? state.user.equippedCosmetic : null;
     $$('[data-equip]').forEach((button) => {
       const id = button.getAttribute('data-equip');
-      const item = byId.get(id);
-      const isEquipped = equippedId === id;
-      button.classList.toggle('is-equipped', isEquipped);
-      if (!item) return;
-      if (item.category === 'unreleased') {
+      const pack = byId.get(id);
+      if (!pack) return;
+      const items = primaryPackItems(id);
+      const done = items.length > 0 && packItemsEquippedCount(id) === items.length;
+      const some = (PACK_ITEMS.get(id) || []).some((i) => state.wardrobe[i.slot] === i.key);
+      button.classList.toggle('is-equipped', done);
+      button.classList.remove('is-locked');
+      if (pack.category === 'unreleased') {
         button.textContent = 'Unreleased';
         button.disabled = true;
         button.title = 'This set is not released for equipping yet.';
-        button.classList.remove('is-locked');
       } else if (state.apiOnline !== true) {
-        button.textContent = 'Equip';
+        button.textContent = 'Equip pack';
         button.disabled = true;
         button.title = state.apiOnline === null
           ? 'Checking the wardrobe connection…'
           : 'The wardrobe API is not connected yet — browsing and previews still work.';
-        button.classList.remove('is-locked');
-      } else if (isEquipped) {
+      } else if (done) {
         button.textContent = 'Equipped ✓';
         button.disabled = false;
-        button.title = 'Click to unequip';
-        button.classList.remove('is-locked');
-      } else if (state.user && !entitles(item)) {
+        button.title = 'Click to unequip this pack’s items';
+      } else if (state.user && !entitles(pack)) {
         button.textContent = 'Locked';
         button.disabled = false;
-        button.title = `${CAT_AVAILABILITY[item.category]} on your account.`;
+        button.title = `${CAT_AVAILABILITY[pack.category]} on your account.`;
         button.classList.add('is-locked');
       } else {
-        button.textContent = 'Equip';
-        button.disabled = false;
-        button.title = '';
-        button.classList.remove('is-locked');
+        button.textContent = items.length ? (some ? 'Equip pack (partial)' : 'Equip pack') : 'No 3D items';
+        button.disabled = !items.length;
+        button.title = items.length ? '' : 'This set has no equippable 3D items yet.';
       }
       const card = button.closest('.cosmetic-card');
       const badge = card ? $('[data-equipped-badge]', card) : null;
-      if (badge) badge.hidden = !isEquipped;
+      if (badge) badge.hidden = !some;
     });
 
+    $$('[data-item-equip]').forEach((button) => {
+      const key = button.getAttribute('data-item-equip');
+      const item = ITEM_BY_KEY.get(key);
+      if (!item) return;
+      const pack = byId.get(item.setId);
+      const equipped = state.wardrobe[item.slot] === key;
+      button.classList.toggle('is-equipped', equipped);
+      button.classList.remove('is-locked');
+      if (pack && pack.category === 'unreleased') {
+        button.textContent = 'Unreleased'; button.disabled = true; button.title = 'Not released yet.';
+      } else if (state.apiOnline !== true) {
+        button.textContent = equipped ? 'Unequip' : 'Equip';
+        button.disabled = true;
+        button.title = state.apiOnline === null ? 'Checking the wardrobe connection…' : 'The wardrobe API is not connected yet.';
+      } else if (equipped) {
+        button.textContent = 'Unequip'; button.disabled = false; button.title = '';
+      } else if (state.user && pack && !entitles(pack)) {
+        button.textContent = 'Locked'; button.disabled = false;
+        button.title = `${CAT_AVAILABILITY[pack.category]} on your account.`;
+        button.classList.add('is-locked');
+      } else {
+        button.textContent = 'Equip'; button.disabled = false; button.title = '';
+      }
+    });
+
+    const slots = $('#wardrobe-slots');
+    if (slots) {
+      slots.innerHTML = '';
+      Object.entries(state.wardrobe).forEach(([slot, key]) => {
+        const item = ITEM_BY_KEY.get(key);
+        const li = document.createElement('li');
+        const label = document.createElement('span');
+        label.textContent = `${SLOT_LABELS[slot] || slot}: ${item ? item.label : key}`;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cosmetic-btn cosmetic-btn-view wardrobe-slot-remove';
+        btn.textContent = 'Unequip';
+        btn.setAttribute('data-unequip-slot', slot);
+        li.append(label, btn);
+        slots.append(li);
+      });
+    }
+    const clearBtn = $('#wardrobe-clear');
+    if (clearBtn) clearBtn.hidden = Object.keys(state.wardrobe).length === 0;
+
     if (wardrobeEquipped) {
-      wardrobeEquipped.textContent = equippedId ? (titleOf(equippedId) || equippedId) : 'None';
+      const n = Object.keys(state.wardrobe).length;
+      if (n > 0) wardrobeEquipped.textContent = `${n} item${n === 1 ? '' : 's'} equipped`;
+      else if (state.user && state.user.equippedCosmetic) wardrobeEquipped.textContent = titleOf(state.user.equippedCosmetic) || 'None';
+      else wardrobeEquipped.textContent = 'None';
     }
     if (wardrobeEntitlements && state.user) {
       const ent = state.user.entitlements || {};
@@ -243,7 +332,6 @@
       parts.push(`Limited: ${(ent.limited || []).length ? (ent.limited || []).map(titleOf).filter(Boolean).join(', ') : 'none'}`);
       wardrobeEntitlements.textContent = parts.join(' · ');
     }
-    // Keep an open detail dialog in sync (hoisted function declaration).
     if (typeof renderDialogEquip === 'function' && dialogItem !== undefined) {
       try { renderDialogEquip(); } catch (e) { /* dialog not ready yet */ }
     }
@@ -284,13 +372,17 @@
     if (state.apiOnline !== true) return;
     try {
       state.user = await apiFetch('/api/me');
+      setWardrobe(state.user.wardrobe || {});
     } catch (error) {
+      // Session expired or was revoked: drop the previous account's wardrobe
+      // so badges, slot list and 3D preview never show stale items.
       state.user = null;
+      setWardrobe({});
     }
     setWardrobePanel();
   }
 
-  async function setEquipped(cosmeticId) {
+  function requireLinked() {
     if (state.apiOnline !== true) {
       showToast(state.apiOnline === null
         ? 'Still checking the wardrobe connection…'
@@ -304,33 +396,177 @@
       window.setTimeout(() => usernameInput?.focus({ preventScroll: true }), 450);
       return false;
     }
-    const item = cosmeticId ? byId.get(cosmeticId) : null;
-    if (item && item.category !== 'unreleased' && !entitles(item)) {
-      showToast(`Locked: ${CAT_AVAILABILITY[item.category]} on your account.`, false);
-      return false;
+    return true;
+  }
+
+  async function wardrobePut(body) {
+    const res = await apiFetch('/api/me/wardrobe', { method: 'PUT', body });
+    setWardrobe(res.wardrobe || {});
+    setWardrobePanel();
+    return res;
+  }
+
+  // Equip one item. On slot conflict, asks before replacing — never silent.
+  async function equipItem(key, { replace = false, quiet = false, expected } = {}) {
+    const item = ITEM_BY_KEY.get(key);
+    if (!item) return { ok: false };
+    const pack = byId.get(item.setId);
+    if (pack && !entitles(pack)) {
+      if (!quiet) showToast(`Locked: ${CAT_AVAILABILITY[pack.category]} on your account.`, false);
+      return { ok: false, locked: true };
     }
     try {
-      const res = await apiFetch('/api/me/equipped', {
-        method: 'PUT',
-        body: { cosmeticId: cosmeticId || null },
+      await wardrobePut({
+        itemKey: key,
+        ...(replace ? { replace: true } : {}),
+        ...(replace && expected !== undefined ? { expected } : {}),
       });
-      state.user.equippedCosmetic = res.equippedCosmetic;
-      setWardrobePanel();
-      if (cosmeticId) showToast(`Equipped ${item ? item.title : cosmeticId}`);
-      else showToast('Cosmetic unequipped');
+      if (!quiet) showToast(`Equipped ${item.label}`);
+      return { ok: true };
+    } catch (error) {
+      if (error.status === 409 && error.data && error.data.currentItem) {
+        // Resync with the server: local state may be stale (another tab).
+        await refreshMe();
+        const current = ITEM_BY_KEY.get(error.data.currentItem);
+        if (!quiet && window.confirm(`${SLOT_LABELS[item.slot] || item.slot} already has “${current ? current.label : error.data.currentItem}” equipped. Replace it with “${item.label}”?`)) {
+          // Send the item we just showed, so a concurrent change cannot be
+          // silently overwritten: the server returns 409 instead.
+          return equipItem(key, { replace: true, quiet, expected: error.data.currentItem });
+        }
+        return { ok: false, conflict: true };
+      }
+      if (!quiet) showToast(error.message || 'Could not save your cosmetic. Try again.', false);
+      return { ok: false };
+    }
+  }
+
+  async function unequipSlot(slot, expected, { quiet = false } = {}) {
+    if (!requireLinked()) return false;
+    try {
+      await wardrobePut({
+        slot,
+        itemKey: null,
+        ...(typeof expected === 'string' ? { expected } : {}),
+      });
+      if (!quiet) showToast(`${SLOT_LABELS[slot] || slot} cleared`);
       return true;
     } catch (error) {
-      showToast(error.message || 'Could not save your cosmetic. Try again.', false);
+      if (error.status === 409) await refreshMe();
+      if (!quiet) showToast(error.message || 'Could not unequip. Try again.', false);
       return false;
     }
   }
 
+  async function unequipAllItems() {
+    if (!requireLinked()) return false;
+    if (!window.confirm('Unequip every item in your website wardrobe?')) return false;
+    try {
+      await wardrobePut({ clear: true });
+      showToast('Wardrobe cleared');
+      return true;
+    } catch (error) {
+      showToast(error.message || 'Could not clear your wardrobe. Try again.', false);
+      return false;
+    }
+  }
+
+  async function equipPack(setId) {
+    if (!requireLinked()) return false;
+    const pack = byId.get(setId);
+    const targets = primaryPackItems(setId);
+    if (!targets.length) { showToast('This set has no equippable 3D items yet.', false); return false; }
+    if (pack && !entitles(pack)) {
+      showToast(`Locked: ${CAT_AVAILABILITY[pack.category]} on your account.`, false);
+      return false;
+    }
+    const packName = pack ? pack.title : setId;
+    const apply = async (replace, expected) => {
+      await wardrobePut({
+        packId: setId,
+        ...(replace ? { replace: true } : {}),
+        ...(expected ? { expected } : {}),
+      });
+      showToast(`Equipped ${targets.length} item${targets.length === 1 ? '' : 's'} from ${packName}`);
+      return true;
+    };
+    try {
+      return await apply(false);
+    } catch (error) {
+      if (error.status === 409 && error.data && Array.isArray(error.data.conflicts) && error.data.conflicts.length) {
+        // The server rejected the whole pack and changed nothing. Resync so
+        // the confirmation lists the items that are actually equipped now.
+        await refreshMe();
+        const lines = error.data.conflicts.map((c) => {
+          const from = ITEM_BY_KEY.get(c.currentItem);
+          const to = ITEM_BY_KEY.get(c.itemKey);
+          return `${SLOT_LABELS[c.slot] || c.slot}: ${from ? from.label : c.currentItem} → ${to ? to.label : c.itemKey}`;
+        });
+        if (window.confirm(`${packName} needs these occupied slots:\n\n${lines.join('\n')}\n\nReplace them and equip the whole set? Nothing has been changed yet.`)) {
+          // Pin the replace to the items the player just saw. If another tab
+          // changes one of them, the server returns 409 and writes nothing.
+          const expected = {};
+          error.data.conflicts.forEach((c) => { expected[c.slot] = c.currentItem; });
+          try { return await apply(true, expected); }
+          catch (retryError) {
+            if (retryError.status === 409) await refreshMe();
+            showToast(retryError.message || 'Could not equip the set. Nothing was changed.', false);
+            return false;
+          }
+        }
+        return false;
+      }
+      showToast(error.message || 'Could not equip the set. Nothing was changed.', false);
+      return false;
+    }
+  }
+
+  async function unequipPackItems(setId) {
+    if (!requireLinked()) return false;
+    const items = PACK_ITEMS.get(setId) || [];
+    let changed = false;
+    for (const item of items) {
+      if (state.wardrobe[item.slot] === item.key) {
+        const ok = await unequipSlot(item.slot, item.key, { quiet: true });
+        if (!ok) {
+          // Earlier slots were unequipped; refresh so the UI matches the
+          // server, and say so instead of claiming nothing changed.
+          await refreshMe();
+          showToast(changed
+            ? 'Some pack items could not be unequipped — your wardrobe was refreshed.'
+            : 'Could not unequip the pack items. Your wardrobe was refreshed.', false);
+          return false;
+        }
+        changed = true;
+      }
+    }
+    showToast(changed ? 'Pack items unequipped' : 'No items from this pack are equipped');
+    return changed;
+  }
+
   document.addEventListener('click', (event) => {
+    const itemButton = event.target.closest('[data-item-equip]');
+    if (itemButton && !itemButton.disabled) {
+      const key = itemButton.getAttribute('data-item-equip');
+      const item = ITEM_BY_KEY.get(key);
+      if (item) {
+        if (state.wardrobe[item.slot] === key) unequipSlot(item.slot, key);
+        else if (requireLinked()) equipItem(key);
+      }
+      return;
+    }
+    const slotButton = event.target.closest('[data-unequip-slot]');
+    if (slotButton) {
+      const slot = slotButton.getAttribute('data-unequip-slot');
+      unequipSlot(slot, state.wardrobe[slot]);
+      return;
+    }
     const equipButton = event.target.closest('[data-equip]');
     if (equipButton && !equipButton.disabled) {
       const id = equipButton.getAttribute('data-equip');
-      const isEquipped = state.user && state.user.equippedCosmetic === id;
-      setEquipped(isEquipped ? null : id);
+      const items = primaryPackItems(id);
+      const allDone = items.length > 0 && items.every((i) => state.wardrobe[i.slot] === i.key);
+      if (allDone) unequipPackItems(id);
+      else equipPack(id);
     }
   });
 
@@ -373,10 +609,11 @@
   $('#wardrobe-logout')?.addEventListener('click', async () => {
     try { await apiFetch('/api/link/logout', { method: 'POST' }); } catch (e) { /* already signed out */ }
     state.user = null;
+    setWardrobe({});
     setWardrobePanel();
     showToast('Signed out of the wardrobe.');
   });
-  $('#wardrobe-unequip')?.addEventListener('click', () => setEquipped(null));
+  $('#wardrobe-clear')?.addEventListener('click', () => unequipAllItems());
 
   // Probe the API so the page stays honest on a purely static host.
   (async () => {
@@ -424,34 +661,41 @@
   function renderDialogEquip() {
     if (!dialogItem || !dialogEls.equip) return;
     const item = dialogItem;
-    const isEquipped = state.user && state.user.equippedCosmetic === item.id;
+    const packItems = primaryPackItems(item.id);
+    const equippedCount = packItems.filter((i) => state.wardrobe[i.slot] === i.key).length;
+    const allEquipped = packItems.length > 0 && equippedCount === packItems.length;
+    const anyEquipped = (PACK_ITEMS.get(item.id) || []).some((i) => state.wardrobe[i.slot] === i.key);
     const btn = dialogEls.equip;
     btn.disabled = false;
     btn.classList.remove('is-locked');
-    if (dialogEls.equippedBadge) dialogEls.equippedBadge.hidden = !isEquipped;
+    if (dialogEls.equippedBadge) dialogEls.equippedBadge.hidden = !anyEquipped;
     if (item.category === 'unreleased') {
       btn.textContent = 'Unreleased';
       btn.disabled = true;
       if (dialogEls.status) dialogEls.status.textContent = 'This set is catalogued but not released yet. Its item list below is preserved from the server packs.';
+    } else if (!packItems.length) {
+      btn.textContent = 'No 3D items';
+      btn.disabled = true;
+      if (dialogEls.status) dialogEls.status.textContent = 'This set has no equippable 3D items yet — showing catalogue artwork only.';
     } else if (state.apiOnline !== true) {
-      btn.textContent = 'Equip';
+      btn.textContent = 'Equip pack';
       btn.disabled = true;
       if (dialogEls.status) dialogEls.status.textContent = state.apiOnline === null
         ? 'Checking the wardrobe connection…'
         : 'The wardrobe API isn’t connected yet, so equipping is paused here. Browsing and previews still work.';
-    } else if (isEquipped) {
-      btn.textContent = 'Unequip';
-      if (dialogEls.status) dialogEls.status.textContent = 'This cosmetic is currently equipped on your account.';
+    } else if (allEquipped) {
+      btn.textContent = 'Unequip pack';
+      if (dialogEls.status) dialogEls.status.textContent = 'All equippable items of this set are equipped in your website wardrobe.';
     } else if (state.user && !entitles(item)) {
       btn.textContent = 'Locked';
       btn.classList.add('is-locked');
       if (dialogEls.status) dialogEls.status.textContent = `${CAT_AVAILABILITY[item.category]}. You don’t own this set yet — it isn’t granted by viewing it here.`;
     } else if (!state.user) {
-      btn.textContent = 'Equip';
-      if (dialogEls.status) dialogEls.status.textContent = 'Link your account above to equip this cosmetic from the website.';
+      btn.textContent = 'Equip pack';
+      if (dialogEls.status) dialogEls.status.textContent = 'Link your account above to equip items from this set.';
     } else {
-      btn.textContent = 'Equip';
-      if (dialogEls.status) dialogEls.status.textContent = 'Equipping saves this cosmetic to your website wardrobe — it previews on your character here.';
+      btn.textContent = equippedCount > 0 ? `Equip pack (${equippedCount}/${packItems.length} equipped)` : 'Equip pack';
+      if (dialogEls.status) dialogEls.status.textContent = 'Equip individual items below, or apply the whole set here. Saved to your website wardrobe — it previews on your character.';
     }
   }
 
@@ -503,10 +747,42 @@
     }
     if (dialogEls.contents) {
       dialogEls.contents.innerHTML = '';
-      if (item.groups && item.groups.length) {
+      const registryItems = item.items || [];
+      const byLabel = new Map();
+      registryItems.forEach((reg) => {
+        byLabel.set(reg.label, reg);
+        (reg.aliases || []).forEach((alias) => {
+          if (!byLabel.has(alias)) byLabel.set(alias, reg);
+        });
+      });
+      const usedKeys = new Set();
+      const makeRow = (name, reg) => {
+        const li = document.createElement('li');
+        li.className = 'cosmetic-item-row';
+        const label = document.createElement('span');
+        label.textContent = name;
+        li.append(label);
+        if (reg) {
+          usedKeys.add(reg.key);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'cosmetic-btn cosmetic-btn-view item-equip-btn';
+          btn.setAttribute('data-item-equip', reg.key);
+          btn.textContent = 'Equip';
+          li.append(btn);
+        } else {
+          const tag = document.createElement('span');
+          tag.className = 'item-unsupported';
+          tag.textContent = 'No 3D model';
+          li.append(tag);
+        }
+        return li;
+      };
+      const groups = item.groups || [];
+      if (groups.length || registryItems.length) {
         const wrap = document.createElement('div');
         wrap.className = 'cosmetic-groups';
-        item.groups.forEach((group) => {
+        groups.forEach((group) => {
           const section = document.createElement('section');
           const h = document.createElement('h4');
           h.textContent = `${group.title} `;
@@ -514,20 +790,29 @@
           count.textContent = String(group.items.length);
           h.append(count);
           const ul = document.createElement('ul');
-          group.items.forEach((name) => {
-            const li = document.createElement('li');
-            li.textContent = name;
-            ul.append(li);
-          });
+          group.items.forEach((name) => ul.append(makeRow(name, byLabel.get(name))));
           section.append(h, ul);
           wrap.append(section);
         });
+        const remaining = registryItems.filter((i) => !usedKeys.has(i.key));
+        if (remaining.length) {
+          const section = document.createElement('section');
+          const h = document.createElement('h4');
+          h.textContent = 'Cosmetic items ';
+          const count = document.createElement('span');
+          count.textContent = String(remaining.length);
+          h.append(count);
+          const ul = document.createElement('ul');
+          remaining.forEach((reg) => ul.append(makeRow(reg.label, reg)));
+          section.append(h, ul);
+          wrap.append(section);
+        }
         dialogEls.contents.append(wrap);
       } else {
-        const p = document.createElement('p');
-        p.className = 'dialog-contents-empty';
-        p.textContent = 'The full item list for this 26.3 set is being catalogued — the server pack already contains its models and textures.';
-        dialogEls.contents.append(p);
+        const p2 = document.createElement('p');
+        p2.className = 'dialog-contents-empty';
+        p2.textContent = 'The full item list for this 26.3 set is being catalogued — the server pack already contains its models and textures.';
+        dialogEls.contents.append(p2);
       }
     }
     renderDialogEquip();
@@ -562,9 +847,11 @@
   });
   dialogEls.equip?.addEventListener('click', async () => {
     if (!dialogItem) return;
-    const isEquipped = state.user && state.user.equippedCosmetic === dialogItem.id;
-    const ok = await setEquipped(isEquipped ? null : dialogItem.id);
-    if (ok) renderDialogEquip();
+    const packItems = primaryPackItems(dialogItem.id);
+    const allEquipped = packItems.length > 0 && packItems.every((i) => state.wardrobe[i.slot] === i.key);
+    if (allEquipped) await unequipPackItems(dialogItem.id);
+    else await equipPack(dialogItem.id);
+    renderDialogEquip();
   });
   // refreshEquipUI() re-renders the open dialog via renderDialogEquip().
 

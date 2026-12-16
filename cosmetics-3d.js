@@ -24,13 +24,26 @@
     return threePromise;
   }
 
+  const ITEM_INDEX = new Map(); // itemKey -> manifest item {key, slot, label, model}
   function loadManifest() {
     if (!manifestPromise) {
       manifestPromise = fetch(new URL('manifest.json', BASE).href)
         .then((r) => (r.ok ? r.json() : {}))
+        .then((man) => {
+          const sets = man.sets || {};
+          for (const setEntry of Object.values(sets)) {
+            for (const item of setEntry.items || []) ITEM_INDEX.set(item.key, item);
+          }
+          return man;
+        })
         .catch(() => ({}));
     }
     return manifestPromise;
+  }
+
+  let wardrobeMap = {};
+  function wardrobeList() {
+    return Object.values(wardrobeMap).map((k) => ITEM_INDEX.get(k)).filter(Boolean);
   }
 
   /* ---------------- Minecraft model -> geometry ---------------- */
@@ -143,18 +156,24 @@
     return group;
   }
 
-  function fitGroupToSlot(group, slot) {
+  function fitGroupToSlot(group, slot, stem) {
     // Viewer-side slot fit: model geometry/textures are untouched; we only
     // center/scale the group to the slot anchor (Nexo equip config is not
     // in this repo, so exact in-game offsets can't be read from assets).
+    const fitKey = slot === 'back'
+      ? (stem && (stem.includes('backpack') || stem === 'back') ? 'backpack' : 'wing')
+      : slot === 'head' ? 'hat'
+      : slot === 'mainhand' ? 'sword'
+      : slot;
     const FIT = {
       wing: { target: 40, anchor: [16, 21, 9.5] },
       backpack: { target: 15, anchor: [16, 18.5, 9] },
       balloon: { target: 20, anchor: [25, 24, 16] },
       hat: { target: 10, anchor: [16, 30.6, 16] },
       sword: { target: 22, anchor: [9, 13, 17] },
-    }[slot];
+    }[fitKey];
     if (!FIT) return;
+    slot = fitKey;
     const box = new THREE.Box3().setFromObject(group, true);
     const size = new THREE.Vector3(); box.getSize(size);
     const maxDim = Math.max(size.x, size.y, size.z) || 1;
@@ -182,6 +201,26 @@
         FIT.anchor[2] - center.z,
       );
     }
+  }
+
+  // Attach a held item to an arm group at the hand point (arm-local px:
+  // shoulder origin, hand at y=-12). Holder follows idle arm swing.
+  function fitToHand(group, armGroup, isOffhand) {
+    const box = new THREE.Box3().setFromObject(group, true);
+    const size = new THREE.Vector3(); box.getSize(size);
+    const maxDim = Math.max(size.x, size.y, size.z) || 1;
+    group.scale.setScalar(22 / maxDim);
+    const box2 = new THREE.Box3().setFromObject(group, true);
+    const center = new THREE.Vector3(); box2.getCenter(center);
+    group.position.set(-center.x, -center.y, -center.z);
+    const holder = new THREE.Group();
+    holder.position.set(0, -12, 2);
+    holder.rotation.x = -0.35;
+    if (isOffhand) holder.rotation.y = Math.PI;
+    holder.add(group);
+    holder.userData.armAttached = true;
+    armGroup.add(holder);
+    return holder;
   }
 
   /* ---------------- Character ---------------- */
@@ -248,6 +287,32 @@
     return tex;
   }
 
+  // Canonical preview items for a set entry (one per slot).
+  function primariesForSet(setEntry) {
+    const items = (setEntry && setEntry.items) || [];
+    const pick = (slot, prefer) => {
+      const inSlot = items.filter((i) => i.slot === slot);
+      if (!inSlot.length) return null;
+      if (prefer) {
+        const hit = inSlot.find((i) => prefer(i));
+        if (hit) return hit;
+      }
+      return inSlot[0];
+    };
+    const out = [];
+    const back = pick('back', (i) => (i.key || '').includes('wing'));
+    if (back) out.push(back);
+    const head = pick('head');
+    if (head) out.push(head);
+    const mh = pick('mainhand', (i) => (i.key || '').endsWith(':sword'));
+    if (mh) out.push(mh);
+    const oh = pick('offhand');
+    if (oh) out.push(oh);
+    const bl = pick('balloon');
+    if (bl) out.push(bl);
+    return out;
+  }
+
   /* ---------------- Viewer class ---------------- */
 
   class Viewer {
@@ -259,6 +324,7 @@
       this.mirrorLeftArm = false;
       this.model = 'classic';
       this.cosmeticGroups = [];
+      this.handHolders = { mainhand: null, offhand: null };
       this.disposed = false;
       this.visible = false;
       this.az = 0.4; this.pol = 1.25;
@@ -324,6 +390,12 @@
     }
 
     buildCharacter() {
+      // Detach held items first so their geometry survives the rebuild.
+      const held = [];
+      for (const slot of ['mainhand', 'offhand']) {
+        const h = this.handHolders && this.handHolders[slot];
+        if (h && h.parent) { h.parent.remove(h); held.push([slot, h]); }
+      }
       // Clear old character (keep cosmetic slot anchors in root space)
       if (this.charGroup) {
         this.root.remove(this.charGroup);
@@ -387,9 +459,10 @@
       char.add(this.headGroup);
 
       this.charGroup = char;
-      // Cosmetic groups live in root space (px), re-add after@@character rebuild keeps order char first
       this.root.add(char);
+      // Root-attached cosmetics re-add; hand-held ones reattach to new arms.
       this.cosmeticGroups.forEach((g) => this.root.add(g));
+      held.forEach(([slot, h]) => { (slot === 'mainhand' ? this.armR : this.armL).add(h); });
     }
 
     currentSkinTexture() {
@@ -420,6 +493,19 @@
     }
 
     clearCosmetics() {
+      const disposeGroup = (g) => {
+        if (g.parent) g.parent.remove(g);
+        g.traverse((o) => {
+          if (o.geometry) o.geometry.dispose();
+          if (o.material) {
+            const mats = Array.isArray(o.material) ? o.material : [o.material];
+            mats.forEach((m) => m.dispose()); // textures stay cached/shared
+          }
+        });
+      };
+      for (const slot of ['mainhand', 'offhand']) {
+        if (this.handHolders && this.handHolders[slot]) { disposeGroup(this.handHolders[slot]); this.handHolders[slot] = null; }
+      }
       for (const g of this.cosmeticGroups) {
         this.root.remove(g);
         g.traverse((o) => {
@@ -433,18 +519,63 @@
       this.cosmeticGroups = [];
     }
 
-    async setCosmetic(entry) {
+    // Clear one slot's held item (used by setWardrobeItems).
+    clearHandSlot(slot) {
+      const h = this.handHolders && this.handHolders[slot];
+      if (!h) return;
+      if (h.parent) h.parent.remove(h);
+      h.traverse((o) => {
+        if (o.geometry) o.geometry.dispose();
+        if (o.material) { (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => m.dispose()); }
+      });
+      this.handHolders[slot] = null;
+    }
+
+    // Apply an explicit item list (wardrobe state or pack primaries).
+    async setWardrobeItems(items) {
+      const gen = (this._wardrobeGen = (this._wardrobeGen || 0) + 1);
+      const dispose = (g) => g.traverse((o) => {
+        if (o.geometry) o.geometry.dispose();
+        if (o.material) (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => m.dispose());
+      });
       this.clearCosmetics();
-      if (!entry) return;
-      for (const slot of ['wing', 'hat', 'backpack', 'balloon', 'sword']) {
-        if (!entry[slot]) continue;
+      for (const item of items || []) {
+        if (!item || !item.model) continue;
         try {
-          const group = await buildCosmeticGroup(entry[slot]);
-          fitGroupToSlot(group, slot);
-          this.cosmeticGroups.push(group);
-          this.root.add(group);
+          const group = await buildCosmeticGroup(item);
+          // A newer wardrobe update started while this model loaded: drop the
+          // stale model instead of mixing two outfits together.
+          if (gen !== this._wardrobeGen) { dispose(group); return; }
+          const stem = (item.key || '').split(':')[1] || '';
+          if (item.slot === 'mainhand') {
+            this.handHolders.mainhand = fitToHand(group, this.armR, false);
+          } else if (item.slot === 'offhand') {
+            this.handHolders.offhand = fitToHand(group, this.armL, true);
+          } else {
+            fitGroupToSlot(group, item.slot, stem);
+            this.cosmeticGroups.push(group);
+            this.root.add(group);
+          }
         } catch (e) { /* missing model: skip slot, artwork fallback remains */ }
       }
+    }
+
+    // Legacy entry point (dialog preview): accepts a v2 set entry
+    // ({items:[...]}) or an old slot-map ({wing:{model},...}).
+    async setCosmetic(entry) {
+      if (!entry) { await this.setWardrobeItems([]); return; }
+      let items = [];
+      if (Array.isArray(entry.items)) {
+        items = primariesForSet(entry);
+      } else {
+        const slotMap = { wing: 'back', backpack: 'back', hat: 'head', balloon: 'balloon', sword: 'mainhand' };
+        for (const [slotKey, slotEntry] of Object.entries(entry)) {
+          if (slotEntry && slotEntry.model && slotMap[slotKey]) {
+            items.push({ key: slotKey, slot: slotMap[slotKey], model: slotEntry.model });
+          }
+        }
+      }
+      await this.setWardrobeItems(items);
     }
 
     setView(name) {
@@ -592,8 +723,10 @@
     currentCosmeticId = id;
     if (!dialogWrap) return;
     const man = await loadManifest();
-    const entry = man && man[id] ? man[id] : null;
-    if (!entry) {
+    const setEntry = (man.sets && man.sets[id]) || null;
+    const primaries = setEntry ? primariesForSet(setEntry) : [];
+    const previewItems = wardrobeList().length ? wardrobeList() : primaries;
+    if (!setEntry || !previewItems.length) {
       // Leave the catalogue artwork as openDialog() set it; just note why
       // there is no 3D character for this set.
       dialogWrap.hidden = true;
@@ -610,9 +743,25 @@
     const viewer = await ensureDialogViewer();
     if (!viewer || currentCosmeticId !== id) return;
     viewer.setVisible(!!dialog?.open);
-    await viewer.setCosmetic(entry);
+    await viewer.setWardrobeItems(previewItems);
     viewer.setView('front');
   }
+
+  async function refreshDialogPreview() {
+    if (!dialogViewer || !dialog?.open || !currentCosmeticId) return;
+    const man = await loadManifest();
+    const setEntry = (man.sets && man.sets[currentCosmeticId]) || null;
+    const list = wardrobeList();
+    await dialogViewer.setWardrobeItems(list.length ? list : primariesForSet(setEntry));
+  }
+
+  window.addEventListener('dice:wardrobe-change', (e) => {
+    wardrobeMap = (e.detail && e.detail.wardrobe) || {};
+    loadManifest().then(() => {
+      if (skinViewer) skinViewer.setWardrobeItems(wardrobeList());
+      refreshDialogPreview();
+    });
+  });
 
   window.addEventListener('dice:cosmetic-open', (e) => {
     showDialogCosmetic(e.detail && e.detail.id).catch(() => {});
@@ -649,6 +798,8 @@
         if (pendingSkinImage) v.setSkinImage(pendingSkinImage, pendingMirrorLeftArm);
         const sel = document.getElementById('skin-model-select');
         if (sel) v.setModel(sel.value);
+        await loadManifest();
+        if (wardrobeList().length) await v.setWardrobeItems(wardrobeList());
         v.setVisible(skin3dActive);
         return v;
       })();

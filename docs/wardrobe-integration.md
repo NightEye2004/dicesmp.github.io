@@ -53,8 +53,9 @@ with the matching HTTP status. Session = HttpOnly cookie set by verify.
 | `POST /api/link/start` | — | `{ username }` → 6-digit code, 10-min expiry. Rate-limit per IP. |
 | `POST /api/link/verify` | — | `{ username, code }` → user object + `Set-Cookie`. |
 | `POST /api/link/logout` | cookie | Clears cookie. |
-| `GET /api/me` | cookie | `{ username, equippedCosmetic, entitlements: { premium, vip, limited[] }, hasSkin, skinUpdatedAt }` |
-| `PUT /api/me/equipped` | cookie | `{ cosmeticId }` equip / `{ cosmeticId: null }` unequip. Server re-validates ownership. |
+| `GET /api/me` | cookie | `{ username, equippedCosmetic, wardrobe: { slot: itemKey }, entitlements: { premium, vip, limited[] }, hasSkin, skinUpdatedAt }` |
+| `PUT /api/me/wardrobe` | cookie | Item-level wardrobe; see below. One item per slot, server-derived slot, 409 on conflict. |
+| `PUT /api/me/equipped` | cookie | Legacy pack-level field `{ cosmeticId }` equip / `{ cosmeticId: null }` unequip. Kept intact; the item wardrobe is authoritative in the UI. |
 | `POST /api/me/skin` | cookie | `{ imageBase64 }` — PNG magic bytes + IHDR size must be 64×64 or 128×128, ≤ 512 KB. Store in R2. |
 | `GET /api/me/skin` | cookie | The user's PNG from R2 (for the studio preview). |
 
@@ -62,6 +63,51 @@ Cosmetic categories come from the catalogue embedded in
 `cosmetics.html` (`free`, `premium`, `vip`, `limited`, `unreleased` per
 set id). Keep the Worker's copy generated from the same source so rules
 can't drift from the page.
+
+## Item-level wardrobe (website fitting room)
+
+Slots: `head`, `chest`, `legs`, `feet`, `back`, `mainhand`, `offhand`,
+`balloon`. One item per slot; backpacks and wings both use `back`, so they
+are mutually exclusive. Armor slots are reserved in the API but no armor
+items are registered yet (pack armor textures have custom layouts that
+cannot be mapped reliably in the browser).
+
+Item identity is `setId:canonicalModelStem` (e.g.
+`set-starlight:sword`). The server-side registry in
+`worker/src/catalog-items.js` is generated from the same source as the
+site payload (`viewer-assets/manifest.json`), and the server always
+derives the slot from that registry — a client-supplied `slot` is ignored.
+Every item is re-checked against the set's entitlement at write time.
+
+`PUT /api/me/wardrobe` bodies:
+
+| Body | Effect |
+| --- | --- |
+| `{ "itemKey": "set-starlight:sword" }` | Equip one item. If its slot holds a different item, **409** with `{ slot, currentItem }` and no write. |
+| `{ "itemKey": "...", "replace": true }` | Replace the occupied slot. |
+| `{ "itemKey": "...", "replace": true, "expected": "set-voidtech:sword" }` | Replace only if the slot still holds the item the player saw (`expected: null` means "only if the slot is empty"). If another tab changed it, **409** and no write. The site always sends this for a confirmed replace. |
+| `{ "slot": "mainhand", "itemKey": null }` | Unequip that slot only. |
+| `{ "slot": "mainhand", "itemKey": null, "expected": "set-starlight:sword" }` | Unequip only if the slot still holds that item (a string is required here); otherwise **409** with `{ slot, currentItem }` and no write. |
+| `{ "clear": true }` | Unequip everything. |
+| `{ "packId": "set-starlight" }` | Equip one representative item per slot for the set. **Atomic**: if any slot conflicts, **409** with `{ conflicts: [{ slot, currentItem, itemKey }] }` and nothing is written. |
+| `{ "packId": "set-starlight", "replace": true, "expected": { "mainhand": "set-voidtech:sword" } }` | Replace the whole set in one transaction, but only the slots still holding the items the player confirmed. A concurrent change returns **409** with the remaining conflicts and writes nothing. |
+
+A set can contain many weapons, but only one item can occupy a slot; the
+pack operation therefore equips one deterministic representative per slot
+(sword for main hand, wings for back, shield for off hand when present,
+otherwise the first registered item in that slot). The site mirrors this
+selection so its "Equip pack" count matches what the server applies.
+
+Conflict handling is never silent: the UI asks before retrying with
+`replace: true`, and the 409 path has already written nothing. On retry the
+site pins the replace to the item it just showed via `expected` (or an
+`expected` map for a pack), so another tab changing that slot cannot be
+overwritten without a fresh confirmation. Bulk writes are a single D1 batch
+guarded by a verification statement, so a concurrent change rolls the whole
+batch back rather than leaving a partial outfit.
+The legacy `users.equipped_cosmetic` column and `PUT /api/me/equipped`
+remain untouched for data preservation; they are not migrated
+automatically.
 
 ## Ownership rules (enforced server-side, never in the browser)
 
@@ -105,6 +151,14 @@ Requirements for the Worker implementation:
 - **Username validation** everywhere: `^[A-Za-z0-9_]{3,16}$`, normalized
   to lowercase for storage, original casing kept for display. Reject
   anything else before lookup/storage.
+- **Cross-site protection**: `ALLOWED_ORIGINS` is an exact allowlist (no
+  `*.github.io` wildcard; the cookie is `SameSite=None`). Writes with an
+  unlisted `Origin` return **403**, JSON bodies are required (a `text/plain`
+  "simple" request returns **415**), and 6-digit link codes use
+  `crypto.getRandomValues`. Raw codes are never written to production logs;
+  only local dev with `ALLOW_DEV_CODES=1` prints them.
+- **409 means no writes**: conflicts, stale-`expected` replaces and stale
+  unequips leave wardrobe rows and `users.revision` untouched.
 
 ## Out of scope: Minecraft server synchronization
 
@@ -131,9 +185,10 @@ Skin upload hardening (Worker side):
 
 1. Create the Worker + R2 bucket + D1 database in a separate private repo.
 2. Set Worker secrets (env vars, never files): session-signing secret.
-   Configure CORS for the Pages origin
-   (`https://web.dicesmp.online` and/or the `github.io` origin) with
-   credentials allowed.
+   Configure `ALLOWED_ORIGINS` with the exact Pages origin
+   (`https://web.dicesmp.online`) — credentials are allowed for that origin
+   only; there is no `github.io` wildcard. `ALLOW_DEV_CODES` must be absent
+   in production, and raw link codes are never logged in production.
 3. Implement the contract above; verify with the same scenarios:
    link → equip Free (200), equip Premium without entitlement (403),
    grant entitlement → equip (200), Unreleased (403), skin PNG

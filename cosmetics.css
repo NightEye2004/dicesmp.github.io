@@ -1163,6 +1163,34 @@ img.cosmetic-texture-art {
 .skin-preview-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 #skin-3d-toggle[aria-pressed="true"] { border-color: rgba(249, 224, 103, .7); color: #f9e067; }
 
+/* Item-level wardrobe rows + slot list */
+.cosmetic-item-row {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-basis: 100%;
+  padding: 7px 9px !important;
+}
+.cosmetic-item-row > span:first-child { min-width: 0; }
+.item-unsupported { flex: none; color: #84798e; font: 9.5px var(--mono); letter-spacing: .5px; text-transform: uppercase; }
+.item-equip-btn { flex: none; min-height: 30px; padding: 6px 11px; font-size: 11px; }
+.item-equip-btn.is-equipped { background: #1d2b1f; border-color: rgba(74, 222, 128, .55); color: #86efac; }
+.item-equip-btn.is-locked { background: #2a2133; border-color: rgba(167, 156, 176, .35); color: #d6d0dc; }
+.wardrobe-slots { display: grid; gap: 7px; margin: 12px 0 0; padding: 0; list-style: none; }
+.wardrobe-slots:empty { display: none; }
+.wardrobe-slots li {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 9px 11px;
+  border: 1px solid rgba(167, 156, 176, .2);
+  border-radius: 10px;
+  background: rgba(23, 15, 28, .55);
+  font-size: 12.5px;
+}
+.wardrobe-slot-remove { min-height: 30px; padding: 6px 11px; font-size: 11px; }
+.wardrobe-clear { margin-top: 12px; }
+.wardrobe-clear[hidden] { display: none; }
+
 @media (max-width: 900px) {
   .wardrobe-panel { grid-template-columns: 1fr; }
   .cosmetic-dialog-grid { grid-template-columns: 1fr; }
