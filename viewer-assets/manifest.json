@@ -1,0 +1,5088 @@
+{
+ "version": 2,
+ "sets": {
+  "set-starlight": {
+   "items": [
+    {
+     "key": "set-starlight:axe",
+     "slot": "mainhand",
+     "label": "Star Light Axe",
+     "model": "models/set-starlight/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-starlight:battle_axe",
+     "slot": "mainhand",
+     "label": "Star Light Battle Axe",
+     "model": "models/set-starlight/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-starlight:blade",
+     "slot": "mainhand",
+     "label": "Star Light Blade",
+     "model": "models/set-starlight/blade.json",
+     "sourceFile": "blade.json"
+    },
+    {
+     "key": "set-starlight:bow",
+     "slot": "mainhand",
+     "label": "Star Light Bow",
+     "model": "models/set-starlight/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-starlight:dagger",
+     "slot": "mainhand",
+     "label": "Star Light Dagger",
+     "model": "models/set-starlight/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-starlight:hoe",
+     "slot": "mainhand",
+     "label": "Star Light Hoe",
+     "model": "models/set-starlight/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-starlight:pickaxe",
+     "slot": "mainhand",
+     "label": "Star Light Pickaxe",
+     "model": "models/set-starlight/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-starlight:shield",
+     "slot": "offhand",
+     "label": "Star Light Shield",
+     "model": "models/set-starlight/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-starlight:shovel",
+     "slot": "mainhand",
+     "label": "Star Light Shovel",
+     "model": "models/set-starlight/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-starlight:sickle",
+     "slot": "mainhand",
+     "label": "Star Light Sickle",
+     "model": "models/set-starlight/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-starlight:spear",
+     "slot": "mainhand",
+     "label": "Star Light Spear",
+     "model": "models/set-starlight/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-starlight:staff",
+     "slot": "mainhand",
+     "label": "Star Light Staff",
+     "model": "models/set-starlight/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-starlight:sword",
+     "slot": "mainhand",
+     "label": "Star Light Sword",
+     "model": "models/set-starlight/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-starlight:wings",
+     "slot": "back",
+     "label": "Star Light Wings",
+     "model": "models/set-starlight/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Star Light Wings Cosmetics",
+      "Star Light Wings Cosmetics Normal 2",
+      "Star Light Wings Cosmetics Self",
+      "Star Light Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Star Light Boots",
+    "Star Light Chestplate",
+    "Star Light Helmet",
+    "Star Light Leggings",
+    "Star Light Chest",
+    "Star Light Key"
+   ],
+   "primary_mainhand": "models/set-starlight/axe.json",
+   "primary_offhand": "models/set-starlight/shield.json",
+   "primary_back": "models/set-starlight/wings.json"
+  },
+  "set-voidtech": {
+   "items": [
+    {
+     "key": "set-voidtech:axe",
+     "slot": "mainhand",
+     "label": "Voidtech Axe",
+     "model": "models/set-voidtech/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-voidtech:battle_axe",
+     "slot": "mainhand",
+     "label": "Voidtech Battle Axe",
+     "model": "models/set-voidtech/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-voidtech:bow",
+     "slot": "mainhand",
+     "label": "Voidtech Bow",
+     "model": "models/set-voidtech/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-voidtech:crossbow",
+     "slot": "mainhand",
+     "label": "Voidtech Crossbow",
+     "model": "models/set-voidtech/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-voidtech:fishing_rod",
+     "slot": "mainhand",
+     "label": "Voidtech Fishing Rod",
+     "model": "models/set-voidtech/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-voidtech:hoe",
+     "slot": "mainhand",
+     "label": "Voidtech Hoe",
+     "model": "models/set-voidtech/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-voidtech:pickaxe",
+     "slot": "mainhand",
+     "label": "Voidtech Pickaxe",
+     "model": "models/set-voidtech/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-voidtech:shield",
+     "slot": "offhand",
+     "label": "Voidtech Shield",
+     "model": "models/set-voidtech/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-voidtech:shovel",
+     "slot": "mainhand",
+     "label": "Voidtech Shovel",
+     "model": "models/set-voidtech/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-voidtech:sickle",
+     "slot": "mainhand",
+     "label": "Voidtech Sickle",
+     "model": "models/set-voidtech/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-voidtech:spear",
+     "slot": "mainhand",
+     "label": "Voidtech Spear",
+     "model": "models/set-voidtech/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-voidtech:staff",
+     "slot": "mainhand",
+     "label": "Voidtech Staff",
+     "model": "models/set-voidtech/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-voidtech:sword",
+     "slot": "mainhand",
+     "label": "Voidtech Sword",
+     "model": "models/set-voidtech/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-voidtech:wings",
+     "slot": "back",
+     "label": "Voidtech Wings",
+     "model": "models/set-voidtech/wings.json",
+     "sourceFile": "wings.json"
+    }
+   ],
+   "unsupported": [
+    "Voidtech Boots",
+    "Voidtech Chestplate",
+    "Voidtech Helmet",
+    "Voidtech Leggings",
+    "Voidtech Chest",
+    "Voidtech Key"
+   ],
+   "primary_mainhand": "models/set-voidtech/axe.json",
+   "primary_offhand": "models/set-voidtech/shield.json",
+   "primary_back": "models/set-voidtech/wings.json"
+  },
+  "set-demon-lord": {
+   "items": [
+    {
+     "key": "set-demon-lord:axe",
+     "slot": "mainhand",
+     "label": "Demon Lord Axe",
+     "model": "models/set-demon-lord/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-demon-lord:battle_axe",
+     "slot": "mainhand",
+     "label": "Demon Lord Battle Axe",
+     "model": "models/set-demon-lord/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-demon-lord:bow",
+     "slot": "mainhand",
+     "label": "Demon Lord Bow",
+     "model": "models/set-demon-lord/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-demon-lord:crossbow",
+     "slot": "mainhand",
+     "label": "Demon Lord Crossbow",
+     "model": "models/set-demon-lord/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-demon-lord:dagger",
+     "slot": "mainhand",
+     "label": "Demon Lord Dagger",
+     "model": "models/set-demon-lord/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-demon-lord:hoe",
+     "slot": "mainhand",
+     "label": "Demon Lord Hoe",
+     "model": "models/set-demon-lord/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-demon-lord:pickaxe",
+     "slot": "mainhand",
+     "label": "Demon Lord Pickaxe",
+     "model": "models/set-demon-lord/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-demon-lord:shield",
+     "slot": "offhand",
+     "label": "Demon Lord Shield",
+     "model": "models/set-demon-lord/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-demon-lord:shovel",
+     "slot": "mainhand",
+     "label": "Demon Lord Shovel",
+     "model": "models/set-demon-lord/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-demon-lord:sickle",
+     "slot": "mainhand",
+     "label": "Demon Lord Sickle",
+     "model": "models/set-demon-lord/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-demon-lord:spear",
+     "slot": "mainhand",
+     "label": "Demon Lord Spear",
+     "model": "models/set-demon-lord/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-demon-lord:staff",
+     "slot": "mainhand",
+     "label": "Demon Lord Staff",
+     "model": "models/set-demon-lord/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-demon-lord:sword",
+     "slot": "mainhand",
+     "label": "Demon Lord Sword",
+     "model": "models/set-demon-lord/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-demon-lord:wings",
+     "slot": "back",
+     "label": "Demon Lord Wings",
+     "model": "models/set-demon-lord/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Demon Lord Wings Cosmetics",
+      "Demon Lord Wings Cosmetics Normal 2",
+      "Demon Lord Wings Cosmetics Self",
+      "Demon Lord Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Demon Lord Boots",
+    "Demon Lord Chestplate",
+    "Demon Lord Helmet",
+    "Demon Lord Leggings",
+    "Demon Lord Chest",
+    "Demon Lord Key"
+   ],
+   "primary_mainhand": "models/set-demon-lord/axe.json",
+   "primary_offhand": "models/set-demon-lord/shield.json",
+   "primary_back": "models/set-demon-lord/wings.json"
+  },
+  "set-radiance": {
+   "items": [
+    {
+     "key": "set-radiance:axe",
+     "slot": "mainhand",
+     "label": "Radiance Axe",
+     "model": "models/set-radiance/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-radiance:battle_axe",
+     "slot": "mainhand",
+     "label": "Radiance Battle Axe",
+     "model": "models/set-radiance/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-radiance:blade",
+     "slot": "mainhand",
+     "label": "Radiance Blade",
+     "model": "models/set-radiance/blade.json",
+     "sourceFile": "blade.json"
+    },
+    {
+     "key": "set-radiance:bow",
+     "slot": "mainhand",
+     "label": "Radiance Bow",
+     "model": "models/set-radiance/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-radiance:fishing_rod",
+     "slot": "mainhand",
+     "label": "Radiance Fishing Rod",
+     "model": "models/set-radiance/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-radiance:halberd",
+     "slot": "mainhand",
+     "label": "Radiance Halberd",
+     "model": "models/set-radiance/halberd.json",
+     "sourceFile": "halberd.json"
+    },
+    {
+     "key": "set-radiance:hammer",
+     "slot": "mainhand",
+     "label": "Radiance Hammer",
+     "model": "models/set-radiance/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-radiance:hoe",
+     "slot": "mainhand",
+     "label": "Radiance Hoe",
+     "model": "models/set-radiance/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-radiance:pickaxe",
+     "slot": "mainhand",
+     "label": "Radiance Pickaxe",
+     "model": "models/set-radiance/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-radiance:shield",
+     "slot": "offhand",
+     "label": "Radiance Shield",
+     "model": "models/set-radiance/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-radiance:shovel",
+     "slot": "mainhand",
+     "label": "Radiance Shovel",
+     "model": "models/set-radiance/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-radiance:spear",
+     "slot": "mainhand",
+     "label": "Radiance Spear",
+     "model": "models/set-radiance/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-radiance:staff",
+     "slot": "mainhand",
+     "label": "Radiance Staff",
+     "model": "models/set-radiance/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-radiance:sword",
+     "slot": "mainhand",
+     "label": "Radiance Sword",
+     "model": "models/set-radiance/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-radiance:wings",
+     "slot": "back",
+     "label": "Radiance Wings",
+     "model": "models/set-radiance/wings.json",
+     "sourceFile": "wings.json"
+    }
+   ],
+   "unsupported": [
+    "Radiance Boots",
+    "Radiance Chestplate",
+    "Radiance Helmet",
+    "Radiance Leggings",
+    "Radiance Chest",
+    "Radiance Key"
+   ],
+   "primary_mainhand": "models/set-radiance/axe.json",
+   "primary_offhand": "models/set-radiance/shield.json",
+   "primary_back": "models/set-radiance/wings.json"
+  },
+  "set-cardael": {
+   "items": [
+    {
+     "key": "set-cardael:axe",
+     "slot": "mainhand",
+     "label": "Cardael Axe",
+     "model": "models/set-cardael/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-cardael:bow",
+     "slot": "mainhand",
+     "label": "Cardael Bow",
+     "model": "models/set-cardael/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-cardael:crossbow",
+     "slot": "mainhand",
+     "label": "Cardael Crossbow",
+     "model": "models/set-cardael/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-cardael:fishing_rod",
+     "slot": "mainhand",
+     "label": "Cardael Fishing Rod",
+     "model": "models/set-cardael/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-cardael:hammer",
+     "slot": "mainhand",
+     "label": "Cardael Hammer",
+     "model": "models/set-cardael/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-cardael:hoe",
+     "slot": "mainhand",
+     "label": "Cardael Hoe",
+     "model": "models/set-cardael/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-cardael:mace",
+     "slot": "mainhand",
+     "label": "Cardael Mace",
+     "model": "models/set-cardael/mace.json",
+     "sourceFile": "mace.json"
+    },
+    {
+     "key": "set-cardael:pickaxe",
+     "slot": "mainhand",
+     "label": "Cardael Pickaxe",
+     "model": "models/set-cardael/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-cardael:scythe",
+     "slot": "mainhand",
+     "label": "Cardael Scythe",
+     "model": "models/set-cardael/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-cardael:shield",
+     "slot": "offhand",
+     "label": "Cardael Shield",
+     "model": "models/set-cardael/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-cardael:shovel",
+     "slot": "mainhand",
+     "label": "Cardael Shovel",
+     "model": "models/set-cardael/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-cardael:spear",
+     "slot": "mainhand",
+     "label": "Cardael Spear",
+     "model": "models/set-cardael/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-cardael:staff",
+     "slot": "mainhand",
+     "label": "Cardael Staff",
+     "model": "models/set-cardael/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-cardael:sword",
+     "slot": "mainhand",
+     "label": "Cardael Sword",
+     "model": "models/set-cardael/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-cardael:trident",
+     "slot": "mainhand",
+     "label": "Cardael Trident",
+     "model": "models/set-cardael/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-cardael:wings",
+     "slot": "back",
+     "label": "Cardael Wings",
+     "model": "models/set-cardael/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Cardael Wings Cosmetics",
+      "Cardael Wings Cosmetics Normal 2",
+      "Cardael Wings Cosmetics Self",
+      "Cardael Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Cardael Helmet",
+    "Cardael Boots",
+    "Cardael Chestplate",
+    "Cardael Helmet",
+    "Cardael Helmet Cosmetics",
+    "Cardael Leggings",
+    "Cardael Chest",
+    "Cardael Key"
+   ],
+   "primary_mainhand": "models/set-cardael/axe.json",
+   "primary_offhand": "models/set-cardael/shield.json",
+   "primary_back": "models/set-cardael/wings.json"
+  },
+  "set-loki": {
+   "items": [
+    {
+     "key": "set-loki:axe",
+     "slot": "mainhand",
+     "label": "Loki Axe",
+     "model": "models/set-loki/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-loki:back",
+     "slot": "back",
+     "label": "Loki Back",
+     "model": "models/set-loki/back.json",
+     "sourceFile": "back.json",
+     "aliases": [
+      "Loki Back Normal",
+      "Loki Back Normal 2",
+      "Loki Back Self",
+      "Loki Back Self 2"
+     ]
+    },
+    {
+     "key": "set-loki:backpack",
+     "slot": "back",
+     "label": "Loki Backpack",
+     "model": "models/set-loki/backpack.json",
+     "sourceFile": "backpack.json",
+     "aliases": [
+      "Loki Backpack Normal",
+      "Loki Backpack Normal 2",
+      "Loki Backpack Self",
+      "Loki Backpack Self 2"
+     ]
+    },
+    {
+     "key": "set-loki:bow",
+     "slot": "mainhand",
+     "label": "Loki Bow",
+     "model": "models/set-loki/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-loki:crossbow",
+     "slot": "mainhand",
+     "label": "Loki Crossbow",
+     "model": "models/set-loki/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-loki:dagger",
+     "slot": "mainhand",
+     "label": "Loki Dagger",
+     "model": "models/set-loki/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-loki:fishing_rod",
+     "slot": "mainhand",
+     "label": "Loki Fishing Rod",
+     "model": "models/set-loki/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-loki:greatsword",
+     "slot": "mainhand",
+     "label": "Loki Greatsword",
+     "model": "models/set-loki/greatsword.json",
+     "sourceFile": "greatsword.json"
+    },
+    {
+     "key": "set-loki:hammer",
+     "slot": "mainhand",
+     "label": "Loki Hammer",
+     "model": "models/set-loki/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-loki:hoe",
+     "slot": "mainhand",
+     "label": "Loki Hoe",
+     "model": "models/set-loki/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-loki:mace",
+     "slot": "mainhand",
+     "label": "Loki Mace",
+     "model": "models/set-loki/mace.json",
+     "sourceFile": "mace.json"
+    },
+    {
+     "key": "set-loki:pickaxe",
+     "slot": "mainhand",
+     "label": "Loki Pickaxe",
+     "model": "models/set-loki/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-loki:shield",
+     "slot": "offhand",
+     "label": "Loki Shield",
+     "model": "models/set-loki/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-loki:shovel",
+     "slot": "mainhand",
+     "label": "Loki Shovel",
+     "model": "models/set-loki/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-loki:spear",
+     "slot": "mainhand",
+     "label": "Loki Spear",
+     "model": "models/set-loki/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-loki:staff",
+     "slot": "mainhand",
+     "label": "Loki Staff",
+     "model": "models/set-loki/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-loki:sword",
+     "slot": "mainhand",
+     "label": "Loki Sword",
+     "model": "models/set-loki/sword.json",
+     "sourceFile": "sword.json"
+    }
+   ],
+   "unsupported": [
+    "Loki Hat",
+    "Loki Boots",
+    "Loki Chestplate",
+    "Loki Helmet",
+    "Loki Leggings",
+    "Loki Chest",
+    "Loki Key"
+   ],
+   "primary_mainhand": "models/set-loki/axe.json",
+   "primary_back": "models/set-loki/back.json",
+   "primary_offhand": "models/set-loki/shield.json"
+  },
+  "set-mariposa-requiem": {
+   "items": [
+    {
+     "key": "set-mariposa-requiem:axe",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Axe",
+     "model": "models/set-mariposa-requiem/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-mariposa-requiem:bow",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Bow",
+     "model": "models/set-mariposa-requiem/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-mariposa-requiem:crossbow",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Crossbow",
+     "model": "models/set-mariposa-requiem/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-mariposa-requiem:dagger",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Dagger",
+     "model": "models/set-mariposa-requiem/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-mariposa-requiem:fishing_rod",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Fishing Rod",
+     "model": "models/set-mariposa-requiem/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-mariposa-requiem:hammer",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Hammer",
+     "model": "models/set-mariposa-requiem/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-mariposa-requiem:hat",
+     "slot": "head",
+     "label": "Mariposa Requiem Hat",
+     "model": "models/set-mariposa-requiem/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-mariposa-requiem:hoe",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Hoe",
+     "model": "models/set-mariposa-requiem/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-mariposa-requiem:pickaxe",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Pickaxe",
+     "model": "models/set-mariposa-requiem/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-mariposa-requiem:rapier_sword",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Rapier Sword",
+     "model": "models/set-mariposa-requiem/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-mariposa-requiem:scythe",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Scythe",
+     "model": "models/set-mariposa-requiem/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-mariposa-requiem:shield",
+     "slot": "offhand",
+     "label": "Mariposa Requiem Shield",
+     "model": "models/set-mariposa-requiem/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-mariposa-requiem:shovel",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Shovel",
+     "model": "models/set-mariposa-requiem/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-mariposa-requiem:spear",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Spear",
+     "model": "models/set-mariposa-requiem/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-mariposa-requiem:staff",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Staff",
+     "model": "models/set-mariposa-requiem/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-mariposa-requiem:sword",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Sword",
+     "model": "models/set-mariposa-requiem/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-mariposa-requiem:trident",
+     "slot": "mainhand",
+     "label": "Mariposa Requiem Trident",
+     "model": "models/set-mariposa-requiem/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-mariposa-requiem:wing",
+     "slot": "back",
+     "label": "Mariposa Requiem Wings",
+     "model": "models/set-mariposa-requiem/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-mariposa-requiem:wing_1",
+     "slot": "back",
+     "label": "Mariposa Requiem Wings 1",
+     "model": "models/set-mariposa-requiem/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Mariposa Requiem Boots",
+    "Mariposa Requiem Chestplate",
+    "Mariposa Requiem Helmet",
+    "Mariposa Requiem Leggings",
+    "Mariposa Requiem Chest",
+    "Mariposa Requiem Key"
+   ],
+   "primary_mainhand": "models/set-mariposa-requiem/axe.json",
+   "primary_head": "models/set-mariposa-requiem/hat.json",
+   "primary_offhand": "models/set-mariposa-requiem/shield.json",
+   "primary_back": "models/set-mariposa-requiem/wing.json"
+  },
+  "set-luxentura-zeraphylex": {
+   "items": [
+    {
+     "key": "set-luxentura-zeraphylex:axe",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Axe",
+     "model": "models/set-luxentura-zeraphylex/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:bow",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Bow",
+     "model": "models/set-luxentura-zeraphylex/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:crossbow",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Crossbow",
+     "model": "models/set-luxentura-zeraphylex/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:dagger",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Dagger",
+     "model": "models/set-luxentura-zeraphylex/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:fishing_rod",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Fishing Rod",
+     "model": "models/set-luxentura-zeraphylex/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:hammer",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Hammer",
+     "model": "models/set-luxentura-zeraphylex/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:hat",
+     "slot": "head",
+     "label": "Luxentura Zeraphylex Hat",
+     "model": "models/set-luxentura-zeraphylex/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:hoe",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Hoe",
+     "model": "models/set-luxentura-zeraphylex/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:pickaxe",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Pickaxe",
+     "model": "models/set-luxentura-zeraphylex/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:rapier_sword",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Rapier Sword",
+     "model": "models/set-luxentura-zeraphylex/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:scythe",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Scythe",
+     "model": "models/set-luxentura-zeraphylex/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:shield",
+     "slot": "offhand",
+     "label": "Luxentura Zeraphylex Shield",
+     "model": "models/set-luxentura-zeraphylex/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:shovel",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Shovel",
+     "model": "models/set-luxentura-zeraphylex/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:spear",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Spear",
+     "model": "models/set-luxentura-zeraphylex/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:staff",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Staff",
+     "model": "models/set-luxentura-zeraphylex/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:sword",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Sword",
+     "model": "models/set-luxentura-zeraphylex/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:trident",
+     "slot": "mainhand",
+     "label": "Luxentura Zeraphylex Trident",
+     "model": "models/set-luxentura-zeraphylex/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-luxentura-zeraphylex:wing",
+     "slot": "back",
+     "label": "Luxentura Zeraphylex Wing",
+     "model": "models/set-luxentura-zeraphylex/wing.json",
+     "sourceFile": "wing.json"
+    }
+   ],
+   "unsupported": [
+    "Luxentura Zeraphylex Boots",
+    "Luxentura Zeraphylex Chestplate",
+    "Luxentura Zeraphylex Helmet",
+    "Luxentura Zeraphylex Leggings",
+    "Luxentura Zeraphylex Chest",
+    "Luxentura Zeraphylex Key"
+   ],
+   "primary_mainhand": "models/set-luxentura-zeraphylex/axe.json",
+   "primary_head": "models/set-luxentura-zeraphylex/hat.json",
+   "primary_offhand": "models/set-luxentura-zeraphylex/shield.json",
+   "primary_back": "models/set-luxentura-zeraphylex/wing.json"
+  },
+  "set-phoenix-mecha-sovereign": {
+   "items": [
+    {
+     "key": "set-phoenix-mecha-sovereign:axe",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Axe",
+     "model": "models/set-phoenix-mecha-sovereign/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:bow",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Bow",
+     "model": "models/set-phoenix-mecha-sovereign/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:crossbow",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Crossbow",
+     "model": "models/set-phoenix-mecha-sovereign/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:dagger",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Dagger",
+     "model": "models/set-phoenix-mecha-sovereign/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:fishing_rod",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Fishing Rod",
+     "model": "models/set-phoenix-mecha-sovereign/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:hammer",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Hammer",
+     "model": "models/set-phoenix-mecha-sovereign/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:hat",
+     "slot": "head",
+     "label": "Phoenix Mecha Sovereign Hat",
+     "model": "models/set-phoenix-mecha-sovereign/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:hoe",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Hoe",
+     "model": "models/set-phoenix-mecha-sovereign/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:pickaxe",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Pickaxe",
+     "model": "models/set-phoenix-mecha-sovereign/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:rapier_sword",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Rapier Sword",
+     "model": "models/set-phoenix-mecha-sovereign/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:scythe",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Scythe",
+     "model": "models/set-phoenix-mecha-sovereign/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:shield",
+     "slot": "offhand",
+     "label": "Phoenix Mecha Sovereign Shield",
+     "model": "models/set-phoenix-mecha-sovereign/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:shovel",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Shovel",
+     "model": "models/set-phoenix-mecha-sovereign/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:spear",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Spear",
+     "model": "models/set-phoenix-mecha-sovereign/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:staff",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Staff",
+     "model": "models/set-phoenix-mecha-sovereign/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:sword",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Sword",
+     "model": "models/set-phoenix-mecha-sovereign/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:trident",
+     "slot": "mainhand",
+     "label": "Phoenix Mecha Sovereign Trident",
+     "model": "models/set-phoenix-mecha-sovereign/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:wing",
+     "slot": "back",
+     "label": "Phoenix Mecha Sovereign Wings",
+     "model": "models/set-phoenix-mecha-sovereign/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-phoenix-mecha-sovereign:wing_1",
+     "slot": "back",
+     "label": "Phoenix Mecha Sovereign Wings 1",
+     "model": "models/set-phoenix-mecha-sovereign/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Phoenix Mecha Sovereign Boots",
+    "Phoenix Mecha Sovereign Chestplate",
+    "Phoenix Mecha Sovereign Helmet",
+    "Phoenix Mecha Sovereign Leggings",
+    "Phoenix Mecha Sovereign Chest",
+    "Phoenix Mecha Sovereign Key"
+   ],
+   "primary_mainhand": "models/set-phoenix-mecha-sovereign/axe.json",
+   "primary_head": "models/set-phoenix-mecha-sovereign/hat.json",
+   "primary_offhand": "models/set-phoenix-mecha-sovereign/shield.json",
+   "primary_back": "models/set-phoenix-mecha-sovereign/wing.json"
+  },
+  "set-darkflame": {
+   "items": [
+    {
+     "key": "set-darkflame:axe",
+     "slot": "mainhand",
+     "label": "Darkflame Axe",
+     "model": "models/set-darkflame/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-darkflame:bow",
+     "slot": "mainhand",
+     "label": "Darkflame Bow",
+     "model": "models/set-darkflame/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-darkflame:fishing_rod",
+     "slot": "mainhand",
+     "label": "Darkflame Fishing Rod",
+     "model": "models/set-darkflame/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-darkflame:gauntlet",
+     "slot": "mainhand",
+     "label": "Darkflame Gauntlet",
+     "model": "models/set-darkflame/gauntlet.json",
+     "sourceFile": "gauntlet.json"
+    },
+    {
+     "key": "set-darkflame:hoe",
+     "slot": "mainhand",
+     "label": "Darkflame Hoe",
+     "model": "models/set-darkflame/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-darkflame:mace",
+     "slot": "mainhand",
+     "label": "Darkflame Mace",
+     "model": "models/set-darkflame/mace.json",
+     "sourceFile": "mace.json"
+    },
+    {
+     "key": "set-darkflame:pickaxe",
+     "slot": "mainhand",
+     "label": "Darkflame Pickaxe",
+     "model": "models/set-darkflame/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-darkflame:shield",
+     "slot": "offhand",
+     "label": "Darkflame Shield",
+     "model": "models/set-darkflame/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-darkflame:shovel",
+     "slot": "mainhand",
+     "label": "Darkflame Shovel",
+     "model": "models/set-darkflame/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-darkflame:sickle",
+     "slot": "mainhand",
+     "label": "Darkflame Sickle",
+     "model": "models/set-darkflame/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-darkflame:spear",
+     "slot": "mainhand",
+     "label": "Darkflame Spear",
+     "model": "models/set-darkflame/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-darkflame:staff",
+     "slot": "mainhand",
+     "label": "Darkflame Staff",
+     "model": "models/set-darkflame/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-darkflame:sword",
+     "slot": "mainhand",
+     "label": "Darkflame Sword",
+     "model": "models/set-darkflame/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-darkflame:wing",
+     "slot": "back",
+     "label": "Darkflame Wing",
+     "model": "models/set-darkflame/wing.json",
+     "sourceFile": "wing.json"
+    }
+   ],
+   "unsupported": [
+    "Darkflame Helmet 2",
+    "Darkflame Boots",
+    "Darkflame Chestplate",
+    "Darkflame Helmet",
+    "Darkflame Leggings",
+    "Darkflame Chest",
+    "Darkflame Chest Opening",
+    "Darkflame Key"
+   ],
+   "primary_mainhand": "models/set-darkflame/axe.json",
+   "primary_offhand": "models/set-darkflame/shield.json",
+   "primary_back": "models/set-darkflame/wing.json"
+  },
+  "set-voidfang-paragon": {
+   "items": [
+    {
+     "key": "set-voidfang-paragon:axe",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Axe",
+     "model": "models/set-voidfang-paragon/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-voidfang-paragon:bow",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Bow",
+     "model": "models/set-voidfang-paragon/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-voidfang-paragon:crossbow",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Crossbow",
+     "model": "models/set-voidfang-paragon/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-voidfang-paragon:dagger",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Dagger",
+     "model": "models/set-voidfang-paragon/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-voidfang-paragon:fishing_rod",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Fishing Rod",
+     "model": "models/set-voidfang-paragon/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-voidfang-paragon:hammer",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Hammer",
+     "model": "models/set-voidfang-paragon/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-voidfang-paragon:hat",
+     "slot": "head",
+     "label": "Voidfang Paragon Hat",
+     "model": "models/set-voidfang-paragon/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-voidfang-paragon:hoe",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Hoe",
+     "model": "models/set-voidfang-paragon/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-voidfang-paragon:pickaxe",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Pickaxe",
+     "model": "models/set-voidfang-paragon/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-voidfang-paragon:rapier_sword",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Rapier Sword",
+     "model": "models/set-voidfang-paragon/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-voidfang-paragon:scythe",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Scythe",
+     "model": "models/set-voidfang-paragon/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-voidfang-paragon:shield",
+     "slot": "offhand",
+     "label": "Voidfang Paragon Shield",
+     "model": "models/set-voidfang-paragon/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-voidfang-paragon:shovel",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Shovel",
+     "model": "models/set-voidfang-paragon/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-voidfang-paragon:spear",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Spear",
+     "model": "models/set-voidfang-paragon/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-voidfang-paragon:staff",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Staff",
+     "model": "models/set-voidfang-paragon/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-voidfang-paragon:sword",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Sword",
+     "model": "models/set-voidfang-paragon/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-voidfang-paragon:trident",
+     "slot": "mainhand",
+     "label": "Voidfang Paragon Trident",
+     "model": "models/set-voidfang-paragon/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-voidfang-paragon:wing",
+     "slot": "back",
+     "label": "Voidfang Paragon Wings",
+     "model": "models/set-voidfang-paragon/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-voidfang-paragon:wing_1",
+     "slot": "back",
+     "label": "Voidfang Paragon Wings 1",
+     "model": "models/set-voidfang-paragon/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Voidfang Paragon Boots",
+    "Voidfang Paragon Chestplate",
+    "Voidfang Paragon Helmet",
+    "Voidfang Paragon Leggings",
+    "Voidfang Paragon Chest",
+    "Voidfang Paragon Key"
+   ],
+   "primary_mainhand": "models/set-voidfang-paragon/axe.json",
+   "primary_head": "models/set-voidfang-paragon/hat.json",
+   "primary_offhand": "models/set-voidfang-paragon/shield.json",
+   "primary_back": "models/set-voidfang-paragon/wing.json"
+  },
+  "set-valentine": {
+   "items": [
+    {
+     "key": "set-valentine:axe",
+     "slot": "mainhand",
+     "label": "Valentine Axe",
+     "model": "models/set-valentine/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-valentine:bouquet",
+     "slot": "mainhand",
+     "label": "Valentine Bouquet",
+     "model": "models/set-valentine/bouquet.json",
+     "sourceFile": "bouquet.json",
+     "aliases": [
+      "Valentine Bouquet Cosmetics",
+      "Valentine Bouquet Cosmetics Normal 2",
+      "Valentine Bouquet Cosmetics Self",
+      "Valentine Bouquet Cosmetics Self 2"
+     ]
+    },
+    {
+     "key": "set-valentine:bow",
+     "slot": "mainhand",
+     "label": "Valentine Bow",
+     "model": "models/set-valentine/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-valentine:crossbow",
+     "slot": "mainhand",
+     "label": "Valentine Crossbow",
+     "model": "models/set-valentine/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-valentine:fishing_rod",
+     "slot": "mainhand",
+     "label": "Valentine Fishing Rod",
+     "model": "models/set-valentine/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-valentine:hammer",
+     "slot": "mainhand",
+     "label": "Valentine Hammer",
+     "model": "models/set-valentine/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-valentine:hoe",
+     "slot": "mainhand",
+     "label": "Valentine Hoe",
+     "model": "models/set-valentine/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-valentine:pickaxe",
+     "slot": "mainhand",
+     "label": "Valentine Pickaxe",
+     "model": "models/set-valentine/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-valentine:scythe",
+     "slot": "mainhand",
+     "label": "Valentine Scythe",
+     "model": "models/set-valentine/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-valentine:shield",
+     "slot": "offhand",
+     "label": "Valentine Shield",
+     "model": "models/set-valentine/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-valentine:shovel",
+     "slot": "mainhand",
+     "label": "Valentine Shovel",
+     "model": "models/set-valentine/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-valentine:spear",
+     "slot": "mainhand",
+     "label": "Valentine Spear",
+     "model": "models/set-valentine/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-valentine:staff",
+     "slot": "mainhand",
+     "label": "Valentine Staff",
+     "model": "models/set-valentine/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-valentine:sword",
+     "slot": "mainhand",
+     "label": "Valentine Sword",
+     "model": "models/set-valentine/sword.json",
+     "sourceFile": "sword.json",
+     "aliases": [
+      "Valentine Great Sword"
+     ]
+    },
+    {
+     "key": "set-valentine:trident",
+     "slot": "mainhand",
+     "label": "Valentine Trident",
+     "model": "models/set-valentine/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-valentine:wings",
+     "slot": "back",
+     "label": "Valentine Wings",
+     "model": "models/set-valentine/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Valentine Wings Cosmetics",
+      "Valentine Wings Cosmetics Normal 2",
+      "Valentine Wings Cosmetics Self",
+      "Valentine Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Valentine Head",
+    "Valentine Boots",
+    "Valentine Chestplate",
+    "Valentine Head Cosmetics",
+    "Valentine Helmet",
+    "Valentine Leggings",
+    "Valentine Chest",
+    "Valentine Key"
+   ],
+   "primary_mainhand": "models/set-valentine/axe.json",
+   "primary_offhand": "models/set-valentine/shield.json",
+   "primary_back": "models/set-valentine/wings.json"
+  },
+  "set-pi-ata-party": {
+   "items": [
+    {
+     "key": "set-pi-ata-party:axe",
+     "slot": "mainhand",
+     "label": "Piñata Party Axe",
+     "model": "models/set-pi-ata-party/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-pi-ata-party:bow",
+     "slot": "mainhand",
+     "label": "Piñata Party Bow",
+     "model": "models/set-pi-ata-party/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-pi-ata-party:crossbow",
+     "slot": "mainhand",
+     "label": "Piñata Party Crossbow",
+     "model": "models/set-pi-ata-party/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-pi-ata-party:fishing_rod",
+     "slot": "mainhand",
+     "label": "Piñata Party Fishing Rod",
+     "model": "models/set-pi-ata-party/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-pi-ata-party:hoe",
+     "slot": "mainhand",
+     "label": "Piñata Party Hoe",
+     "model": "models/set-pi-ata-party/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-pi-ata-party:mace",
+     "slot": "mainhand",
+     "label": "Piñata Party Mace",
+     "model": "models/set-pi-ata-party/mace.json",
+     "sourceFile": "mace.json"
+    },
+    {
+     "key": "set-pi-ata-party:pickaxe",
+     "slot": "mainhand",
+     "label": "Piñata Party Pickaxe",
+     "model": "models/set-pi-ata-party/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-pi-ata-party:shield",
+     "slot": "offhand",
+     "label": "Piñata Party Shield",
+     "model": "models/set-pi-ata-party/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-pi-ata-party:shovel",
+     "slot": "mainhand",
+     "label": "Piñata Party Shovel",
+     "model": "models/set-pi-ata-party/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-pi-ata-party:spear",
+     "slot": "mainhand",
+     "label": "Piñata Party Spear",
+     "model": "models/set-pi-ata-party/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-pi-ata-party:staff",
+     "slot": "mainhand",
+     "label": "Piñata Party Staff",
+     "model": "models/set-pi-ata-party/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-pi-ata-party:sword",
+     "slot": "mainhand",
+     "label": "Piñata Party Sword",
+     "model": "models/set-pi-ata-party/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-pi-ata-party:trident",
+     "slot": "mainhand",
+     "label": "Piñata Party Trident",
+     "model": "models/set-pi-ata-party/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-pi-ata-party:wings",
+     "slot": "back",
+     "label": "Piñata Party Wings",
+     "model": "models/set-pi-ata-party/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Piñata Party Wings Cosmetics",
+      "Piñata Party Wings Cosmetics Normal 2",
+      "Piñata Party Wings Cosmetics Self",
+      "Piñata Party Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Piñata Party Helmet",
+    "Piñata Party Chest",
+    "Piñata Party Key"
+   ],
+   "primary_mainhand": "models/set-pi-ata-party/axe.json",
+   "primary_offhand": "models/set-pi-ata-party/shield.json",
+   "primary_back": "models/set-pi-ata-party/wings.json"
+  },
+  "set-aetherburn": {
+   "items": [
+    {
+     "key": "set-aetherburn:axe",
+     "slot": "mainhand",
+     "label": "Aetherburn Axe",
+     "model": "models/set-aetherburn/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-aetherburn:battle_axe",
+     "slot": "mainhand",
+     "label": "Aetherburn Battle Axe",
+     "model": "models/set-aetherburn/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-aetherburn:bow",
+     "slot": "mainhand",
+     "label": "Aetherburn Bow",
+     "model": "models/set-aetherburn/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-aetherburn:crossbow",
+     "slot": "mainhand",
+     "label": "Aetherburn Crossbow",
+     "model": "models/set-aetherburn/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-aetherburn:fishing_rod",
+     "slot": "mainhand",
+     "label": "Aetherburn Fishing Rod",
+     "model": "models/set-aetherburn/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-aetherburn:hoe",
+     "slot": "mainhand",
+     "label": "Aetherburn Hoe",
+     "model": "models/set-aetherburn/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-aetherburn:pickaxe",
+     "slot": "mainhand",
+     "label": "Aetherburn Pickaxe",
+     "model": "models/set-aetherburn/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-aetherburn:shield",
+     "slot": "offhand",
+     "label": "Aetherburn Shield",
+     "model": "models/set-aetherburn/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-aetherburn:shovel",
+     "slot": "mainhand",
+     "label": "Aetherburn Shovel",
+     "model": "models/set-aetherburn/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-aetherburn:sickle",
+     "slot": "mainhand",
+     "label": "Aetherburn Sickle",
+     "model": "models/set-aetherburn/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-aetherburn:spear",
+     "slot": "mainhand",
+     "label": "Aetherburn Spear",
+     "model": "models/set-aetherburn/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-aetherburn:staff",
+     "slot": "mainhand",
+     "label": "Aetherburn Staff",
+     "model": "models/set-aetherburn/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-aetherburn:sword",
+     "slot": "mainhand",
+     "label": "Aetherburn Sword",
+     "model": "models/set-aetherburn/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-aetherburn:wings",
+     "slot": "back",
+     "label": "Aetherburn Wings",
+     "model": "models/set-aetherburn/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Aetherburn Wings Cosmetics",
+      "Aetherburn Wings Cosmetics Normal 2",
+      "Aetherburn Wings Cosmetics Self",
+      "Aetherburn Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Aetherburn Boots",
+    "Aetherburn Chestplate",
+    "Aetherburn Helmet",
+    "Aetherburn Leggings",
+    "Aetherburn Chest",
+    "Aetherburn Key"
+   ],
+   "primary_mainhand": "models/set-aetherburn/axe.json",
+   "primary_offhand": "models/set-aetherburn/shield.json",
+   "primary_back": "models/set-aetherburn/wings.json"
+  },
+  "set-oni-no-noroi": {
+   "items": [
+    {
+     "key": "set-oni-no-noroi:axe",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Axe",
+     "model": "models/set-oni-no-noroi/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-oni-no-noroi:bow",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Bow",
+     "model": "models/set-oni-no-noroi/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-oni-no-noroi:crossbow",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Crossbow",
+     "model": "models/set-oni-no-noroi/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-oni-no-noroi:dagger",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Dagger",
+     "model": "models/set-oni-no-noroi/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-oni-no-noroi:fishing_rod",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Fishing Rod",
+     "model": "models/set-oni-no-noroi/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-oni-no-noroi:hammer",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Hammer",
+     "model": "models/set-oni-no-noroi/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-oni-no-noroi:hat",
+     "slot": "head",
+     "label": "Oni no Noroi Hat",
+     "model": "models/set-oni-no-noroi/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-oni-no-noroi:hoe",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Hoe",
+     "model": "models/set-oni-no-noroi/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-oni-no-noroi:pickaxe",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Pickaxe",
+     "model": "models/set-oni-no-noroi/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-oni-no-noroi:rapier_sword",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Rapier Sword",
+     "model": "models/set-oni-no-noroi/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-oni-no-noroi:scythe",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Scythe",
+     "model": "models/set-oni-no-noroi/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-oni-no-noroi:shield",
+     "slot": "offhand",
+     "label": "Oni no Noroi Shield",
+     "model": "models/set-oni-no-noroi/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-oni-no-noroi:shovel",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Shovel",
+     "model": "models/set-oni-no-noroi/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-oni-no-noroi:spear",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Spear",
+     "model": "models/set-oni-no-noroi/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-oni-no-noroi:staff",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Staff",
+     "model": "models/set-oni-no-noroi/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-oni-no-noroi:sword",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Sword",
+     "model": "models/set-oni-no-noroi/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-oni-no-noroi:trident",
+     "slot": "mainhand",
+     "label": "Oni no Noroi Trident",
+     "model": "models/set-oni-no-noroi/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-oni-no-noroi:wing",
+     "slot": "back",
+     "label": "Oni no Noroi Wings",
+     "model": "models/set-oni-no-noroi/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-oni-no-noroi:wing_1",
+     "slot": "back",
+     "label": "Oni no Noroi Wings 1",
+     "model": "models/set-oni-no-noroi/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Oni no Noroi Boots",
+    "Oni no Noroi Chestplate",
+    "Oni no Noroi Helmet",
+    "Oni no Noroi Leggings",
+    "Oni no Noroi Chest",
+    "Oni no Noroi Key"
+   ],
+   "primary_mainhand": "models/set-oni-no-noroi/axe.json",
+   "primary_head": "models/set-oni-no-noroi/hat.json",
+   "primary_offhand": "models/set-oni-no-noroi/shield.json",
+   "primary_back": "models/set-oni-no-noroi/wing.json"
+  },
+  "set-frostfang-mecha-imperium": {
+   "items": [
+    {
+     "key": "set-frostfang-mecha-imperium:axe",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Axe",
+     "model": "models/set-frostfang-mecha-imperium/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:bow",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Bow",
+     "model": "models/set-frostfang-mecha-imperium/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:crossbow",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Crossbow",
+     "model": "models/set-frostfang-mecha-imperium/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:dagger",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Dagger",
+     "model": "models/set-frostfang-mecha-imperium/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:fishing_rod",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Fishing Rod",
+     "model": "models/set-frostfang-mecha-imperium/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:hammer",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Hammer",
+     "model": "models/set-frostfang-mecha-imperium/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:hoe",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Hoe",
+     "model": "models/set-frostfang-mecha-imperium/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:hat",
+     "slot": "head",
+     "label": "Frostfang Mecha Imperium Hat",
+     "model": "models/set-frostfang-mecha-imperium/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:pickaxe",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Pickaxe",
+     "model": "models/set-frostfang-mecha-imperium/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:rapier_sword",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Rapier Sword",
+     "model": "models/set-frostfang-mecha-imperium/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:scythe",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Scythe",
+     "model": "models/set-frostfang-mecha-imperium/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:shield",
+     "slot": "offhand",
+     "label": "Frostfang Mecha Shield",
+     "model": "models/set-frostfang-mecha-imperium/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:shovel",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Shovel",
+     "model": "models/set-frostfang-mecha-imperium/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:spear",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Spear",
+     "model": "models/set-frostfang-mecha-imperium/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:staff",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Staff",
+     "model": "models/set-frostfang-mecha-imperium/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:sword",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Sword",
+     "model": "models/set-frostfang-mecha-imperium/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:trident",
+     "slot": "mainhand",
+     "label": "Frostfang Mecha Trident",
+     "model": "models/set-frostfang-mecha-imperium/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:wing",
+     "slot": "back",
+     "label": "Frostfang Wings",
+     "model": "models/set-frostfang-mecha-imperium/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-frostfang-mecha-imperium:wing_1",
+     "slot": "back",
+     "label": "Frostfang Wings 2",
+     "model": "models/set-frostfang-mecha-imperium/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Frostfang Mecha Imperium Boots",
+    "Frostfang Mecha Imperium Chestplate",
+    "Frostfang Mecha Imperium Helmet",
+    "Frostfang Mecha Imperium Leggings",
+    "Frostfang Mecha Crate",
+    "Frostfang Mecha Key"
+   ],
+   "primary_mainhand": "models/set-frostfang-mecha-imperium/axe.json",
+   "primary_head": "models/set-frostfang-mecha-imperium/hat.json",
+   "primary_offhand": "models/set-frostfang-mecha-imperium/shield.json",
+   "primary_back": "models/set-frostfang-mecha-imperium/wing.json"
+  },
+  "set-celestial-fox-arsenal": {
+   "items": [
+    {
+     "key": "set-celestial-fox-arsenal:axe",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Axe",
+     "model": "models/set-celestial-fox-arsenal/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:bow",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Bow",
+     "model": "models/set-celestial-fox-arsenal/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:crossbow",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Crossbow",
+     "model": "models/set-celestial-fox-arsenal/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:dagger",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Dagger",
+     "model": "models/set-celestial-fox-arsenal/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:fishing_rod",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Fishing Rod",
+     "model": "models/set-celestial-fox-arsenal/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:hammer",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Hammer",
+     "model": "models/set-celestial-fox-arsenal/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:hat",
+     "slot": "head",
+     "label": "Celestial Fox Arsenal Hat",
+     "model": "models/set-celestial-fox-arsenal/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:hoe",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Hoe",
+     "model": "models/set-celestial-fox-arsenal/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:pickaxe",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Pickaxe",
+     "model": "models/set-celestial-fox-arsenal/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:rapier_sword",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Rapier Sword",
+     "model": "models/set-celestial-fox-arsenal/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:scythe",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Scythe",
+     "model": "models/set-celestial-fox-arsenal/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:shield",
+     "slot": "offhand",
+     "label": "Celestial Fox Arsenal Shield",
+     "model": "models/set-celestial-fox-arsenal/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:shovel",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Shovel",
+     "model": "models/set-celestial-fox-arsenal/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:spear",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Spear",
+     "model": "models/set-celestial-fox-arsenal/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:staff",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Staff",
+     "model": "models/set-celestial-fox-arsenal/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:sword",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Sword",
+     "model": "models/set-celestial-fox-arsenal/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:trident",
+     "slot": "mainhand",
+     "label": "Celestial Fox Arsenal Trident",
+     "model": "models/set-celestial-fox-arsenal/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:wing",
+     "slot": "back",
+     "label": "Celestial Fox Arsenal Wings",
+     "model": "models/set-celestial-fox-arsenal/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-celestial-fox-arsenal:wing_1",
+     "slot": "back",
+     "label": "Celestial Fox Arsenal Wings 1",
+     "model": "models/set-celestial-fox-arsenal/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Celestial Fox Arsenal Boots",
+    "Celestial Fox Arsenal Chestplate",
+    "Celestial Fox Arsenal Helmet",
+    "Celestial Fox Arsenal Leggings",
+    "Celestial Fox Arsenal Chest",
+    "Celestial Fox Arsenal Key"
+   ],
+   "primary_mainhand": "models/set-celestial-fox-arsenal/axe.json",
+   "primary_head": "models/set-celestial-fox-arsenal/hat.json",
+   "primary_offhand": "models/set-celestial-fox-arsenal/shield.json",
+   "primary_back": "models/set-celestial-fox-arsenal/wing.json"
+  },
+  "set-moonveil-fairy": {
+   "items": [
+    {
+     "key": "set-moonveil-fairy:axe",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Axe",
+     "model": "models/set-moonveil-fairy/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-moonveil-fairy:bow",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Bow",
+     "model": "models/set-moonveil-fairy/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-moonveil-fairy:crossbow",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Crossbow",
+     "model": "models/set-moonveil-fairy/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-moonveil-fairy:dagger",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Dagger",
+     "model": "models/set-moonveil-fairy/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-moonveil-fairy:fishing_rod",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Fishing Rod",
+     "model": "models/set-moonveil-fairy/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-moonveil-fairy:hammer",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Hammer",
+     "model": "models/set-moonveil-fairy/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-moonveil-fairy:hat",
+     "slot": "head",
+     "label": "Moonveil Fairy Hat",
+     "model": "models/set-moonveil-fairy/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-moonveil-fairy:hoe",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Hoe",
+     "model": "models/set-moonveil-fairy/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-moonveil-fairy:pickaxe",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Pickaxe",
+     "model": "models/set-moonveil-fairy/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-moonveil-fairy:rapier_sword",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Rapier Sword",
+     "model": "models/set-moonveil-fairy/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-moonveil-fairy:scythe",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Scythe",
+     "model": "models/set-moonveil-fairy/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-moonveil-fairy:shield",
+     "slot": "offhand",
+     "label": "Moonveil Fairy Shield",
+     "model": "models/set-moonveil-fairy/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-moonveil-fairy:shovel",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Shovel",
+     "model": "models/set-moonveil-fairy/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-moonveil-fairy:spear",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Spear",
+     "model": "models/set-moonveil-fairy/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-moonveil-fairy:staff",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Staff",
+     "model": "models/set-moonveil-fairy/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-moonveil-fairy:sword",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Sword",
+     "model": "models/set-moonveil-fairy/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-moonveil-fairy:trident",
+     "slot": "mainhand",
+     "label": "Moonveil Fairy Trident",
+     "model": "models/set-moonveil-fairy/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-moonveil-fairy:wing",
+     "slot": "back",
+     "label": "Moonveil Fairy Wings",
+     "model": "models/set-moonveil-fairy/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-moonveil-fairy:wing_1",
+     "slot": "back",
+     "label": "Moonveil Fairy Wings 1",
+     "model": "models/set-moonveil-fairy/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Moonveil Fairy Boots",
+    "Moonveil Fairy Chestplate",
+    "Moonveil Fairy Helmet",
+    "Moonveil Fairy Leggings",
+    "Moonveil Fairy Chest",
+    "Moonveil Fairy Key"
+   ],
+   "primary_mainhand": "models/set-moonveil-fairy/axe.json",
+   "primary_head": "models/set-moonveil-fairy/hat.json",
+   "primary_offhand": "models/set-moonveil-fairy/shield.json",
+   "primary_back": "models/set-moonveil-fairy/wing.json"
+  },
+  "set-crystalline-core": {
+   "items": [
+    {
+     "key": "set-crystalline-core:axe",
+     "slot": "mainhand",
+     "label": "Crystalline Core Axe",
+     "model": "models/set-crystalline-core/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-crystalline-core:bow",
+     "slot": "mainhand",
+     "label": "Crystalline Core Bow",
+     "model": "models/set-crystalline-core/bow.json",
+     "sourceFile": "bow.json",
+     "aliases": [
+      "Crystalline Core Bow 0",
+      "Crystalline Core Bow 1",
+      "Crystalline Core Bow 2"
+     ]
+    },
+    {
+     "key": "set-crystalline-core:crossbow",
+     "slot": "mainhand",
+     "label": "Crystalline Core Crossbow",
+     "model": "models/set-crystalline-core/crossbow.json",
+     "sourceFile": "crossbow.json",
+     "aliases": [
+      "Crystalline Core Crossbow 0",
+      "Crystalline Core Crossbow 1",
+      "Crystalline Core Crossbow 2",
+      "Crystalline Core Crossbow charged"
+     ]
+    },
+    {
+     "key": "set-crystalline-core:dagger",
+     "slot": "mainhand",
+     "label": "Crystalline Core Dagger",
+     "model": "models/set-crystalline-core/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-crystalline-core:fishing_rod",
+     "slot": "mainhand",
+     "label": "Crystalline Core Fishing Rod",
+     "model": "models/set-crystalline-core/fishing_rod.json",
+     "sourceFile": "fishing_rod.json",
+     "aliases": [
+      "Crystalline Core Fishing Rod cast"
+     ]
+    },
+    {
+     "key": "set-crystalline-core:hammer",
+     "slot": "mainhand",
+     "label": "Crystalline Core Hammer",
+     "model": "models/set-crystalline-core/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-crystalline-core:hat",
+     "slot": "head",
+     "label": "Crystalline Core Hat",
+     "model": "models/set-crystalline-core/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-crystalline-core:hoe",
+     "slot": "mainhand",
+     "label": "Crystalline Core Hoe",
+     "model": "models/set-crystalline-core/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-crystalline-core:pickaxe",
+     "slot": "mainhand",
+     "label": "Crystalline Core Pickaxe",
+     "model": "models/set-crystalline-core/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-crystalline-core:rapier_sword",
+     "slot": "mainhand",
+     "label": "Crystalline Core Rapier Sword",
+     "model": "models/set-crystalline-core/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-crystalline-core:scythe",
+     "slot": "mainhand",
+     "label": "Crystalline Core Scythe",
+     "model": "models/set-crystalline-core/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-crystalline-core:shield",
+     "slot": "offhand",
+     "label": "Crystalline Core Shield",
+     "model": "models/set-crystalline-core/shield.json",
+     "sourceFile": "shield.json",
+     "aliases": [
+      "Crystalline Core Shield blocking"
+     ]
+    },
+    {
+     "key": "set-crystalline-core:shovel",
+     "slot": "mainhand",
+     "label": "Crystalline Core Shovel",
+     "model": "models/set-crystalline-core/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-crystalline-core:spear",
+     "slot": "mainhand",
+     "label": "Crystalline Core Spear",
+     "model": "models/set-crystalline-core/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-crystalline-core:staff",
+     "slot": "mainhand",
+     "label": "Crystalline Core Staff",
+     "model": "models/set-crystalline-core/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-crystalline-core:sword",
+     "slot": "mainhand",
+     "label": "Crystalline Core Sword",
+     "model": "models/set-crystalline-core/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-crystalline-core:trident",
+     "slot": "mainhand",
+     "label": "Crystalline Core Trident",
+     "model": "models/set-crystalline-core/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-crystalline-core:wing",
+     "slot": "back",
+     "label": "Crystalline Core Wing",
+     "model": "models/set-crystalline-core/wing.json",
+     "sourceFile": "wing.json"
+    }
+   ],
+   "unsupported": [
+    "Crystalline Core Boots",
+    "Crystalline Core Chestplate",
+    "Crystalline Core Helmet",
+    "Crystalline Core Leggings",
+    "Crystalline Core Chest",
+    "Crystalline Core Key"
+   ],
+   "primary_mainhand": "models/set-crystalline-core/axe.json",
+   "primary_head": "models/set-crystalline-core/hat.json",
+   "primary_offhand": "models/set-crystalline-core/shield.json",
+   "primary_back": "models/set-crystalline-core/wing.json"
+  },
+  "set-optimus-awakens": {
+   "items": [
+    {
+     "key": "set-optimus-awakens:axe",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Axe",
+     "model": "models/set-optimus-awakens/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-optimus-awakens:bow",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Bow",
+     "model": "models/set-optimus-awakens/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-optimus-awakens:crossbow",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Crossbow",
+     "model": "models/set-optimus-awakens/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-optimus-awakens:dagger",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Dagger",
+     "model": "models/set-optimus-awakens/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-optimus-awakens:fishing_rod",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Fishing Rod",
+     "model": "models/set-optimus-awakens/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-optimus-awakens:hammer",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Hammer",
+     "model": "models/set-optimus-awakens/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-optimus-awakens:hat",
+     "slot": "head",
+     "label": "Optimus Awakens Hat",
+     "model": "models/set-optimus-awakens/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-optimus-awakens:hoe",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Hoe",
+     "model": "models/set-optimus-awakens/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-optimus-awakens:pickaxe",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Pickaxe",
+     "model": "models/set-optimus-awakens/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-optimus-awakens:rapier_sword",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Rapier Sword",
+     "model": "models/set-optimus-awakens/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-optimus-awakens:scythe",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Scythe",
+     "model": "models/set-optimus-awakens/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-optimus-awakens:shield",
+     "slot": "offhand",
+     "label": "Optimus Awakens Shield",
+     "model": "models/set-optimus-awakens/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-optimus-awakens:shovel",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Shovel",
+     "model": "models/set-optimus-awakens/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-optimus-awakens:spear",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Spear",
+     "model": "models/set-optimus-awakens/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-optimus-awakens:staff",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Staff",
+     "model": "models/set-optimus-awakens/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-optimus-awakens:sword",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Sword",
+     "model": "models/set-optimus-awakens/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-optimus-awakens:trident",
+     "slot": "mainhand",
+     "label": "Optimus Awakens Trident",
+     "model": "models/set-optimus-awakens/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-optimus-awakens:wing",
+     "slot": "back",
+     "label": "Optimus Awakens Wing",
+     "model": "models/set-optimus-awakens/wing.json",
+     "sourceFile": "wing.json"
+    }
+   ],
+   "unsupported": [
+    "Optimus Awakens Boots",
+    "Optimus Awakens Chestplate",
+    "Optimus Awakens Helmet",
+    "Optimus Awakens Leggings",
+    "Optimus Awakens Chest",
+    "Optimus Awakens Key"
+   ],
+   "primary_mainhand": "models/set-optimus-awakens/axe.json",
+   "primary_head": "models/set-optimus-awakens/hat.json",
+   "primary_offhand": "models/set-optimus-awakens/shield.json",
+   "primary_back": "models/set-optimus-awakens/wing.json"
+  },
+  "set-malevolent-shrine": {
+   "items": [
+    {
+     "key": "set-malevolent-shrine:axe",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Axe",
+     "model": "models/set-malevolent-shrine/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-malevolent-shrine:backpack",
+     "slot": "back",
+     "label": "Malevolent Shrine Backpack",
+     "model": "models/set-malevolent-shrine/backpack.json",
+     "sourceFile": "backpack.json"
+    },
+    {
+     "key": "set-malevolent-shrine:bow",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Bow",
+     "model": "models/set-malevolent-shrine/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-malevolent-shrine:crossbow",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Crossbow",
+     "model": "models/set-malevolent-shrine/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-malevolent-shrine:dagger",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Dagger",
+     "model": "models/set-malevolent-shrine/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-malevolent-shrine:fishing_rod",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Fishing Rod",
+     "model": "models/set-malevolent-shrine/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-malevolent-shrine:greatsword",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Greatsword",
+     "model": "models/set-malevolent-shrine/greatsword.json",
+     "sourceFile": "greatsword.json"
+    },
+    {
+     "key": "set-malevolent-shrine:hammer",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Hammer",
+     "model": "models/set-malevolent-shrine/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-malevolent-shrine:hat",
+     "slot": "head",
+     "label": "Malevolent Shrine Hat",
+     "model": "models/set-malevolent-shrine/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-malevolent-shrine:hoe",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Hoe",
+     "model": "models/set-malevolent-shrine/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-malevolent-shrine:mace",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Mace",
+     "model": "models/set-malevolent-shrine/mace.json",
+     "sourceFile": "mace.json"
+    },
+    {
+     "key": "set-malevolent-shrine:pickaxe",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Pickaxe",
+     "model": "models/set-malevolent-shrine/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-malevolent-shrine:shield",
+     "slot": "offhand",
+     "label": "Malevolent Shrine Shield",
+     "model": "models/set-malevolent-shrine/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-malevolent-shrine:shovel",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Shovel",
+     "model": "models/set-malevolent-shrine/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-malevolent-shrine:spear",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Spear",
+     "model": "models/set-malevolent-shrine/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-malevolent-shrine:staff",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Staff",
+     "model": "models/set-malevolent-shrine/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-malevolent-shrine:sword",
+     "slot": "mainhand",
+     "label": "Malevolent Shrine Sword",
+     "model": "models/set-malevolent-shrine/sword.json",
+     "sourceFile": "sword.json"
+    }
+   ],
+   "unsupported": [
+    "Malevolent Shrine Boots",
+    "Malevolent Shrine Chestplate",
+    "Malevolent Shrine Helmet",
+    "Malevolent Shrine Leggings",
+    "Malevolent Shrine Chest",
+    "Malevolent Shrine Key"
+   ],
+   "primary_mainhand": "models/set-malevolent-shrine/axe.json",
+   "primary_back": "models/set-malevolent-shrine/backpack.json",
+   "primary_head": "models/set-malevolent-shrine/hat.json",
+   "primary_offhand": "models/set-malevolent-shrine/shield.json"
+  },
+  "set-halloween-candlelight": {
+   "items": [
+    {
+     "key": "set-halloween-candlelight:axe",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Axe",
+     "model": "models/set-halloween-candlelight/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-halloween-candlelight:bow",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Bow",
+     "model": "models/set-halloween-candlelight/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-halloween-candlelight:crossbow",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Crossbow",
+     "model": "models/set-halloween-candlelight/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-halloween-candlelight:dagger",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Dagger",
+     "model": "models/set-halloween-candlelight/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-halloween-candlelight:fishing_rod",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Fishing Rod",
+     "model": "models/set-halloween-candlelight/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-halloween-candlelight:hammer",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Hammer",
+     "model": "models/set-halloween-candlelight/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-halloween-candlelight:hoe",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Hoe",
+     "model": "models/set-halloween-candlelight/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-halloween-candlelight:pickaxe",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Pickaxe",
+     "model": "models/set-halloween-candlelight/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-halloween-candlelight:rapier_sword",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Rapier Sword",
+     "model": "models/set-halloween-candlelight/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-halloween-candlelight:scythe",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Scythe",
+     "model": "models/set-halloween-candlelight/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-halloween-candlelight:shield",
+     "slot": "offhand",
+     "label": "Halloween Candlelight Shield",
+     "model": "models/set-halloween-candlelight/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-halloween-candlelight:shovel",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Shovel",
+     "model": "models/set-halloween-candlelight/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-halloween-candlelight:spear",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Spear",
+     "model": "models/set-halloween-candlelight/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-halloween-candlelight:staff",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Staff",
+     "model": "models/set-halloween-candlelight/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-halloween-candlelight:sword",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Sword",
+     "model": "models/set-halloween-candlelight/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-halloween-candlelight:trident",
+     "slot": "mainhand",
+     "label": "Halloween Candlelight Trident",
+     "model": "models/set-halloween-candlelight/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-halloween-candlelight:wing",
+     "slot": "back",
+     "label": "Halloween Candlelight Wings",
+     "model": "models/set-halloween-candlelight/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-halloween-candlelight:wing_1",
+     "slot": "back",
+     "label": "Halloween Candlelight Wings 1",
+     "model": "models/set-halloween-candlelight/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Halloween Candlelight Chest",
+    "Halloween Candlelight Key"
+   ],
+   "primary_mainhand": "models/set-halloween-candlelight/axe.json",
+   "primary_offhand": "models/set-halloween-candlelight/shield.json",
+   "primary_back": "models/set-halloween-candlelight/wing.json"
+  },
+  "set-asura": {
+   "items": [
+    {
+     "key": "set-asura:axe",
+     "slot": "mainhand",
+     "label": "Asura AXE",
+     "model": "models/set-asura/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-asura:battle_axe",
+     "slot": "mainhand",
+     "label": "Asura BATTLE AXE",
+     "model": "models/set-asura/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-asura:blade",
+     "slot": "mainhand",
+     "label": "Asura BLADE",
+     "model": "models/set-asura/blade.json",
+     "sourceFile": "blade.json"
+    },
+    {
+     "key": "set-asura:bow",
+     "slot": "mainhand",
+     "label": "Asura BOW",
+     "model": "models/set-asura/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-asura:fishing_rod",
+     "slot": "mainhand",
+     "label": "Asura FISHING ROD",
+     "model": "models/set-asura/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-asura:halberd",
+     "slot": "mainhand",
+     "label": "Asura HALBERD",
+     "model": "models/set-asura/halberd.json",
+     "sourceFile": "halberd.json"
+    },
+    {
+     "key": "set-asura:hoe",
+     "slot": "mainhand",
+     "label": "Asura HOE",
+     "model": "models/set-asura/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-asura:pickaxe",
+     "slot": "mainhand",
+     "label": "Asura PICKAXE",
+     "model": "models/set-asura/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-asura:shield",
+     "slot": "offhand",
+     "label": "Asura SHIELD",
+     "model": "models/set-asura/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-asura:shovel",
+     "slot": "mainhand",
+     "label": "Asura SHOVEL",
+     "model": "models/set-asura/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-asura:spear",
+     "slot": "mainhand",
+     "label": "Asura SPEAR",
+     "model": "models/set-asura/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-asura:staff",
+     "slot": "mainhand",
+     "label": "Asura STAFF",
+     "model": "models/set-asura/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-asura:sword",
+     "slot": "mainhand",
+     "label": "Asura SWORD",
+     "model": "models/set-asura/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-asura:wings",
+     "slot": "back",
+     "label": "Asura WINGS",
+     "model": "models/set-asura/wings.json",
+     "sourceFile": "wings.json"
+    }
+   ],
+   "unsupported": [
+    "Asura BOOTS",
+    "Asura CHESTPLATE",
+    "Asura HELMET",
+    "Asura LEGGINGS",
+    "Asura CHEST",
+    "Asura KEY"
+   ],
+   "primary_mainhand": "models/set-asura/axe.json",
+   "primary_offhand": "models/set-asura/shield.json",
+   "primary_back": "models/set-asura/wings.json"
+  },
+  "set-bloodrose-vampire": {
+   "items": [
+    {
+     "key": "set-bloodrose-vampire:axe",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Axe",
+     "model": "models/set-bloodrose-vampire/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:bow",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Bow",
+     "model": "models/set-bloodrose-vampire/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:crossbow",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Crossbow",
+     "model": "models/set-bloodrose-vampire/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:dagger",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Dagger",
+     "model": "models/set-bloodrose-vampire/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:fishing_rod",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Fishing Rod",
+     "model": "models/set-bloodrose-vampire/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:hammer",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Hammer",
+     "model": "models/set-bloodrose-vampire/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:hat",
+     "slot": "head",
+     "label": "Bloodrose Vampire Hat",
+     "model": "models/set-bloodrose-vampire/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:hoe",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Hoe",
+     "model": "models/set-bloodrose-vampire/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:pickaxe",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Pickaxe",
+     "model": "models/set-bloodrose-vampire/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:rapier_sword",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Rapier Sword",
+     "model": "models/set-bloodrose-vampire/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:scythe",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Scythe",
+     "model": "models/set-bloodrose-vampire/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:shield",
+     "slot": "offhand",
+     "label": "Bloodrose Vampire Shield",
+     "model": "models/set-bloodrose-vampire/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:shovel",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Shovel",
+     "model": "models/set-bloodrose-vampire/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:spear",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Spear",
+     "model": "models/set-bloodrose-vampire/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:staff",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Staff",
+     "model": "models/set-bloodrose-vampire/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:sword",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Sword",
+     "model": "models/set-bloodrose-vampire/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:trident",
+     "slot": "mainhand",
+     "label": "Bloodrose Vampire Trident",
+     "model": "models/set-bloodrose-vampire/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:wing",
+     "slot": "back",
+     "label": "Bloodrose Vampire Wings",
+     "model": "models/set-bloodrose-vampire/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-bloodrose-vampire:wing_1",
+     "slot": "back",
+     "label": "Bloodrose Vampire Wings 1",
+     "model": "models/set-bloodrose-vampire/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Bloodrose Vampire Boots",
+    "Bloodrose Vampire Chestplate",
+    "Bloodrose Vampire Helmet",
+    "Bloodrose Vampire Leggings",
+    "Bloodrose Vampire Chest",
+    "Bloodrose Vampire Key"
+   ],
+   "primary_mainhand": "models/set-bloodrose-vampire/axe.json",
+   "primary_head": "models/set-bloodrose-vampire/hat.json",
+   "primary_offhand": "models/set-bloodrose-vampire/shield.json",
+   "primary_back": "models/set-bloodrose-vampire/wing.json"
+  },
+  "set-chronicles": {
+   "items": [
+    {
+     "key": "set-chronicles:axe",
+     "slot": "mainhand",
+     "label": "Chronicles Axe",
+     "model": "models/set-chronicles/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-chronicles:blade",
+     "slot": "mainhand",
+     "label": "Chronicles Blade",
+     "model": "models/set-chronicles/blade.json",
+     "sourceFile": "blade.json"
+    },
+    {
+     "key": "set-chronicles:bow",
+     "slot": "mainhand",
+     "label": "Chronicles Bow",
+     "model": "models/set-chronicles/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-chronicles:fishing_rod",
+     "slot": "mainhand",
+     "label": "Chronicles Fishing Rod",
+     "model": "models/set-chronicles/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-chronicles:halberd",
+     "slot": "mainhand",
+     "label": "Chronicles Halberd",
+     "model": "models/set-chronicles/halberd.json",
+     "sourceFile": "halberd.json"
+    },
+    {
+     "key": "set-chronicles:hoe",
+     "slot": "mainhand",
+     "label": "Chronicles Hoe",
+     "model": "models/set-chronicles/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-chronicles:pickaxe",
+     "slot": "mainhand",
+     "label": "Chronicles Pickaxe",
+     "model": "models/set-chronicles/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-chronicles:shield",
+     "slot": "offhand",
+     "label": "Chronicles Shield",
+     "model": "models/set-chronicles/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-chronicles:shovel",
+     "slot": "mainhand",
+     "label": "Chronicles Shovel",
+     "model": "models/set-chronicles/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-chronicles:staff",
+     "slot": "mainhand",
+     "label": "Chronicles Staff",
+     "model": "models/set-chronicles/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-chronicles:sword",
+     "slot": "mainhand",
+     "label": "Chronicles Sword",
+     "model": "models/set-chronicles/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-chronicles:wings",
+     "slot": "back",
+     "label": "Chronicles Wings",
+     "model": "models/set-chronicles/wings.json",
+     "sourceFile": "wings.json"
+    }
+   ],
+   "unsupported": [
+    "Chronicles Boots",
+    "Chronicles Chestplate",
+    "Chronicles Helmet",
+    "Chronicles Helmet",
+    "Chronicles Leggings",
+    "Chronicles Crossbow",
+    "Chronicles Key"
+   ],
+   "primary_mainhand": "models/set-chronicles/axe.json",
+   "primary_offhand": "models/set-chronicles/shield.json",
+   "primary_back": "models/set-chronicles/wings.json"
+  },
+  "set-cosmo": {
+   "items": [
+    {
+     "key": "set-cosmo:axe",
+     "slot": "mainhand",
+     "label": "Cosmo Axe",
+     "model": "models/set-cosmo/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-cosmo:battle_axe",
+     "slot": "mainhand",
+     "label": "Cosmo Battle Axe",
+     "model": "models/set-cosmo/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-cosmo:blade",
+     "slot": "mainhand",
+     "label": "Cosmo Blade",
+     "model": "models/set-cosmo/blade.json",
+     "sourceFile": "blade.json"
+    },
+    {
+     "key": "set-cosmo:bow",
+     "slot": "mainhand",
+     "label": "Cosmo Bow",
+     "model": "models/set-cosmo/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-cosmo:dagger",
+     "slot": "mainhand",
+     "label": "Cosmo Dagger",
+     "model": "models/set-cosmo/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-cosmo:fishing_rod",
+     "slot": "mainhand",
+     "label": "Cosmo Fishing Rod",
+     "model": "models/set-cosmo/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-cosmo:halberd",
+     "slot": "mainhand",
+     "label": "Cosmo Halberd",
+     "model": "models/set-cosmo/halberd.json",
+     "sourceFile": "halberd.json"
+    },
+    {
+     "key": "set-cosmo:hoe",
+     "slot": "mainhand",
+     "label": "Cosmo Hoe",
+     "model": "models/set-cosmo/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-cosmo:pickaxe",
+     "slot": "mainhand",
+     "label": "Cosmo Pickaxe",
+     "model": "models/set-cosmo/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-cosmo:shield",
+     "slot": "offhand",
+     "label": "Cosmo Shield",
+     "model": "models/set-cosmo/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-cosmo:shovel",
+     "slot": "mainhand",
+     "label": "Cosmo Shovel",
+     "model": "models/set-cosmo/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-cosmo:sickle",
+     "slot": "mainhand",
+     "label": "Cosmo Sickle",
+     "model": "models/set-cosmo/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-cosmo:spear",
+     "slot": "mainhand",
+     "label": "Cosmo Spear",
+     "model": "models/set-cosmo/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-cosmo:staff",
+     "slot": "mainhand",
+     "label": "Cosmo Staff",
+     "model": "models/set-cosmo/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-cosmo:sword",
+     "slot": "mainhand",
+     "label": "Cosmo Sword",
+     "model": "models/set-cosmo/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-cosmo:wings",
+     "slot": "back",
+     "label": "Cosmo Wings",
+     "model": "models/set-cosmo/wings.json",
+     "sourceFile": "wings.json"
+    }
+   ],
+   "unsupported": [
+    "Cosmo Boots",
+    "Cosmo Chestplate",
+    "Cosmo Helmet",
+    "Cosmo Leggings",
+    "Cosmo Chest",
+    "Cosmo Key"
+   ],
+   "primary_mainhand": "models/set-cosmo/axe.json",
+   "primary_offhand": "models/set-cosmo/shield.json",
+   "primary_back": "models/set-cosmo/wings.json"
+  },
+  "set-eagle-ascendant": {
+   "items": [
+    {
+     "key": "set-eagle-ascendant:axe",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Axe",
+     "model": "models/set-eagle-ascendant/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-eagle-ascendant:bow",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Bow",
+     "model": "models/set-eagle-ascendant/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-eagle-ascendant:crossbow",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Crossbow",
+     "model": "models/set-eagle-ascendant/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-eagle-ascendant:dagger",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Dagger",
+     "model": "models/set-eagle-ascendant/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-eagle-ascendant:fishing_rod",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Fishing Rod",
+     "model": "models/set-eagle-ascendant/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-eagle-ascendant:hammer",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Hammer",
+     "model": "models/set-eagle-ascendant/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-eagle-ascendant:hat",
+     "slot": "head",
+     "label": "Eagle Ascendant Hat",
+     "model": "models/set-eagle-ascendant/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-eagle-ascendant:hoe",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Hoe",
+     "model": "models/set-eagle-ascendant/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-eagle-ascendant:pickaxe",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Pickaxe",
+     "model": "models/set-eagle-ascendant/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-eagle-ascendant:rapier_sword",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Rapier Sword",
+     "model": "models/set-eagle-ascendant/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-eagle-ascendant:scythe",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Scythe",
+     "model": "models/set-eagle-ascendant/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-eagle-ascendant:shield",
+     "slot": "offhand",
+     "label": "Eagle Ascendant Shield",
+     "model": "models/set-eagle-ascendant/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-eagle-ascendant:shovel",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Shovel",
+     "model": "models/set-eagle-ascendant/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-eagle-ascendant:spear",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Spear",
+     "model": "models/set-eagle-ascendant/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-eagle-ascendant:staff",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Staff",
+     "model": "models/set-eagle-ascendant/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-eagle-ascendant:sword",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Sword",
+     "model": "models/set-eagle-ascendant/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-eagle-ascendant:trident",
+     "slot": "mainhand",
+     "label": "Eagle Ascendant Trident",
+     "model": "models/set-eagle-ascendant/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-eagle-ascendant:wing",
+     "slot": "back",
+     "label": "Eagle Ascendant Wings",
+     "model": "models/set-eagle-ascendant/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-eagle-ascendant:wing_1",
+     "slot": "back",
+     "label": "Eagle Ascendant Wings 1",
+     "model": "models/set-eagle-ascendant/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [
+    "Eagle Ascendant Boots",
+    "Eagle Ascendant Chestplate",
+    "Eagle Ascendant Helmet",
+    "Eagle Ascendant Leggings",
+    "Eagle Ascendant Chest",
+    "Eagle Ascendant Key"
+   ],
+   "primary_mainhand": "models/set-eagle-ascendant/axe.json",
+   "primary_head": "models/set-eagle-ascendant/hat.json",
+   "primary_offhand": "models/set-eagle-ascendant/shield.json",
+   "primary_back": "models/set-eagle-ascendant/wing.json"
+  },
+  "set-eternal-bones": {
+   "items": [
+    {
+     "key": "set-eternal-bones:axe",
+     "slot": "mainhand",
+     "label": "Eternal Bones Axe",
+     "model": "models/set-eternal-bones/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-eternal-bones:bow",
+     "slot": "mainhand",
+     "label": "Eternal Bones Bow",
+     "model": "models/set-eternal-bones/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-eternal-bones:crossbow",
+     "slot": "mainhand",
+     "label": "Eternal Bones Crossbow",
+     "model": "models/set-eternal-bones/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-eternal-bones:fishing_rod",
+     "slot": "mainhand",
+     "label": "Eternal Bones Fishing Rod",
+     "model": "models/set-eternal-bones/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-eternal-bones:hammer",
+     "slot": "mainhand",
+     "label": "Eternal Bones Hammer",
+     "model": "models/set-eternal-bones/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-eternal-bones:hoe",
+     "slot": "mainhand",
+     "label": "Eternal Bones Hoe",
+     "model": "models/set-eternal-bones/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-eternal-bones:mace",
+     "slot": "mainhand",
+     "label": "Eternal Bones Mace",
+     "model": "models/set-eternal-bones/mace.json",
+     "sourceFile": "mace.json"
+    },
+    {
+     "key": "set-eternal-bones:pickaxe",
+     "slot": "mainhand",
+     "label": "Eternal Bones Pickaxe",
+     "model": "models/set-eternal-bones/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-eternal-bones:scythe",
+     "slot": "mainhand",
+     "label": "Eternal Bones Scythe",
+     "model": "models/set-eternal-bones/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-eternal-bones:shield",
+     "slot": "offhand",
+     "label": "Eternal Bones Shield",
+     "model": "models/set-eternal-bones/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-eternal-bones:shovel",
+     "slot": "mainhand",
+     "label": "Eternal Bones Shovel",
+     "model": "models/set-eternal-bones/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-eternal-bones:spear",
+     "slot": "mainhand",
+     "label": "Eternal Bones Spear",
+     "model": "models/set-eternal-bones/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-eternal-bones:staff",
+     "slot": "mainhand",
+     "label": "Eternal Bones Staff",
+     "model": "models/set-eternal-bones/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-eternal-bones:sword",
+     "slot": "mainhand",
+     "label": "Eternal Bones Sword",
+     "model": "models/set-eternal-bones/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-eternal-bones:trident",
+     "slot": "mainhand",
+     "label": "Eternal Bones Trident",
+     "model": "models/set-eternal-bones/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-eternal-bones:wings",
+     "slot": "back",
+     "label": "Wings Cosmetics",
+     "model": "models/set-eternal-bones/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Eternal Bones Wings",
+      "Wings Cosmetics Normal 2",
+      "Wings Cosmetics Self",
+      "Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Eternal Bones Helmet",
+    "Eternal Bones Boots",
+    "Eternal Bones Chestplate",
+    "Eternal Bones Helmet",
+    "Eternal Bones Leggings",
+    "Helmet Cosmetics",
+    "Eternal Bones Chest",
+    "Eternal Bones Key"
+   ],
+   "primary_mainhand": "models/set-eternal-bones/axe.json",
+   "primary_offhand": "models/set-eternal-bones/shield.json",
+   "primary_back": "models/set-eternal-bones/wings.json"
+  },
+  "set-furnace-gearworks": {
+   "items": [
+    {
+     "key": "set-furnace-gearworks:axe",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Axe",
+     "model": "models/set-furnace-gearworks/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-furnace-gearworks:battle_axe",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Battle Axe",
+     "model": "models/set-furnace-gearworks/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-furnace-gearworks:bow",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Bow",
+     "model": "models/set-furnace-gearworks/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-furnace-gearworks:fishing_rod",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Fishing Rod",
+     "model": "models/set-furnace-gearworks/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-furnace-gearworks:hammer",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Hammer",
+     "model": "models/set-furnace-gearworks/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-furnace-gearworks:hoe",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Hoe",
+     "model": "models/set-furnace-gearworks/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-furnace-gearworks:pickaxe",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Pickaxe",
+     "model": "models/set-furnace-gearworks/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-furnace-gearworks:shield",
+     "slot": "offhand",
+     "label": "Furnace Gearwork Shield",
+     "model": "models/set-furnace-gearworks/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-furnace-gearworks:shovel",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Shovel",
+     "model": "models/set-furnace-gearworks/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-furnace-gearworks:sickle",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Sickle",
+     "model": "models/set-furnace-gearworks/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-furnace-gearworks:spear",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Spear",
+     "model": "models/set-furnace-gearworks/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-furnace-gearworks:sword",
+     "slot": "mainhand",
+     "label": "Furnace Gearwork Sword",
+     "model": "models/set-furnace-gearworks/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-furnace-gearworks:wings",
+     "slot": "back",
+     "label": "Furnace Gearwork Wings",
+     "model": "models/set-furnace-gearworks/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Furnace Gearwork Wings Cosmetics",
+      "Furnace Gearwork Wings Cosmetics Normal 2",
+      "Furnace Gearwork Wings Cosmetics Self",
+      "Furnace Gearwork Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Furnace Gearwork Boots",
+    "Furnace Gearwork Chestplate",
+    "Furnace Gearwork Helmet",
+    "Furnace Gearwork Leggings"
+   ],
+   "primary_mainhand": "models/set-furnace-gearworks/axe.json",
+   "primary_offhand": "models/set-furnace-gearworks/shield.json",
+   "primary_back": "models/set-furnace-gearworks/wings.json"
+  },
+  "set-golden-christmas": {
+   "items": [
+    {
+     "key": "set-golden-christmas:axe",
+     "slot": "mainhand",
+     "label": "Golden Christmas Axe",
+     "model": "models/set-golden-christmas/axe.json",
+     "sourceFile": "gold_axe.json"
+    },
+    {
+     "key": "set-golden-christmas:baton",
+     "slot": "mainhand",
+     "label": "Golden Christmas Baton",
+     "model": "models/set-golden-christmas/baton.json",
+     "sourceFile": "gold_baton.json"
+    },
+    {
+     "key": "set-golden-christmas:bow",
+     "slot": "mainhand",
+     "label": "Golden Christmas Bow",
+     "model": "models/set-golden-christmas/bow.json",
+     "sourceFile": "gold_bow.json"
+    },
+    {
+     "key": "set-golden-christmas:greataxe",
+     "slot": "mainhand",
+     "label": "Golden Christmas Greataxe",
+     "model": "models/set-golden-christmas/greataxe.json",
+     "sourceFile": "gold_greataxe.json"
+    },
+    {
+     "key": "set-golden-christmas:greatsword",
+     "slot": "mainhand",
+     "label": "Golden Christmas Greatsword",
+     "model": "models/set-golden-christmas/greatsword.json",
+     "sourceFile": "gold_greatsword.json"
+    },
+    {
+     "key": "set-golden-christmas:hammer",
+     "slot": "mainhand",
+     "label": "Golden Christmas Hammer",
+     "model": "models/set-golden-christmas/hammer.json",
+     "sourceFile": "gold_hammer.json"
+    },
+    {
+     "key": "set-golden-christmas:hat",
+     "slot": "head",
+     "label": "Golden Christmas Hat",
+     "model": "models/set-golden-christmas/hat.json",
+     "sourceFile": "gold_hat.json"
+    },
+    {
+     "key": "set-golden-christmas:hoe",
+     "slot": "mainhand",
+     "label": "Golden Christmas Hoe",
+     "model": "models/set-golden-christmas/hoe.json",
+     "sourceFile": "gold_hoe.json"
+    },
+    {
+     "key": "set-golden-christmas:pickaxe",
+     "slot": "mainhand",
+     "label": "Golden Christmas Pickaxe",
+     "model": "models/set-golden-christmas/pickaxe.json",
+     "sourceFile": "gold_pickaxe.json"
+    },
+    {
+     "key": "set-golden-christmas:scythe",
+     "slot": "mainhand",
+     "label": "Golden Christmas Scythe",
+     "model": "models/set-golden-christmas/scythe.json",
+     "sourceFile": "gold_scythe.json"
+    },
+    {
+     "key": "set-golden-christmas:shield",
+     "slot": "offhand",
+     "label": "Golden Christmas Shield",
+     "model": "models/set-golden-christmas/shield.json",
+     "sourceFile": "gold_shield.json"
+    },
+    {
+     "key": "set-golden-christmas:shovel",
+     "slot": "mainhand",
+     "label": "Golden Christmas Shovel",
+     "model": "models/set-golden-christmas/shovel.json",
+     "sourceFile": "gold_shovel.json"
+    },
+    {
+     "key": "set-golden-christmas:spear",
+     "slot": "mainhand",
+     "label": "Golden Christmas Spear",
+     "model": "models/set-golden-christmas/spear.json",
+     "sourceFile": "gold_spear.json"
+    },
+    {
+     "key": "set-golden-christmas:staff",
+     "slot": "mainhand",
+     "label": "Golden Christmas Staff",
+     "model": "models/set-golden-christmas/staff.json",
+     "sourceFile": "gold_staff.json"
+    },
+    {
+     "key": "set-golden-christmas:sword",
+     "slot": "mainhand",
+     "label": "Golden Christmas Sword",
+     "model": "models/set-golden-christmas/sword.json",
+     "sourceFile": "gold_sword.json"
+    },
+    {
+     "key": "set-golden-christmas:trident",
+     "slot": "mainhand",
+     "label": "Golden Christmas Trident",
+     "model": "models/set-golden-christmas/trident.json",
+     "sourceFile": "gold_trident.json"
+    },
+    {
+     "key": "set-golden-christmas:wings",
+     "slot": "back",
+     "label": "Golden Christmas Wings",
+     "model": "models/set-golden-christmas/wings.json",
+     "sourceFile": "gold_wings.json"
+    }
+   ],
+   "unsupported": [
+    "Golden Christmas Boots",
+    "Golden Christmas Chestplate",
+    "Golden Christmas Leggings",
+    "Golden Christmas Chest",
+    "Golden Christmas Key"
+   ],
+   "primary_mainhand": "models/set-golden-christmas/axe.json",
+   "primary_head": "models/set-golden-christmas/hat.json",
+   "primary_offhand": "models/set-golden-christmas/shield.json",
+   "primary_back": "models/set-golden-christmas/wings.json"
+  },
+  "set-magic-paw": {
+   "items": [
+    {
+     "key": "set-magic-paw:axe",
+     "slot": "mainhand",
+     "label": "Magic Paw Axe",
+     "model": "models/set-magic-paw/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-magic-paw:bow",
+     "slot": "mainhand",
+     "label": "Magic Paw Bow",
+     "model": "models/set-magic-paw/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-magic-paw:crossbow",
+     "slot": "mainhand",
+     "label": "Magic Paw Crossbow",
+     "model": "models/set-magic-paw/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-magic-paw:fishing_rod",
+     "slot": "mainhand",
+     "label": "Magic Paw Fishing Rod",
+     "model": "models/set-magic-paw/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-magic-paw:hoe",
+     "slot": "mainhand",
+     "label": "Magic Paw Hoe",
+     "model": "models/set-magic-paw/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-magic-paw:mace",
+     "slot": "mainhand",
+     "label": "Magic Paw Mace",
+     "model": "models/set-magic-paw/mace.json",
+     "sourceFile": "mace.json"
+    },
+    {
+     "key": "set-magic-paw:pickaxe",
+     "slot": "mainhand",
+     "label": "Magic Paw Pickaxe",
+     "model": "models/set-magic-paw/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-magic-paw:shield",
+     "slot": "offhand",
+     "label": "Magic Paw Shield",
+     "model": "models/set-magic-paw/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-magic-paw:shovel",
+     "slot": "mainhand",
+     "label": "Magic Paw Shovel",
+     "model": "models/set-magic-paw/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-magic-paw:spear",
+     "slot": "mainhand",
+     "label": "Magic Paw Spear",
+     "model": "models/set-magic-paw/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-magic-paw:staff",
+     "slot": "mainhand",
+     "label": "Magic Paw Staff",
+     "model": "models/set-magic-paw/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-magic-paw:sword",
+     "slot": "mainhand",
+     "label": "Magic Paw Sword",
+     "model": "models/set-magic-paw/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-magic-paw:trident",
+     "slot": "mainhand",
+     "label": "Magic Paw Trident",
+     "model": "models/set-magic-paw/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-magic-paw:wings",
+     "slot": "back",
+     "label": "Magic Paw Wings",
+     "model": "models/set-magic-paw/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Magic Paw Wings Cosmetics",
+      "Magic Paw Wings Cosmetics Normal 2",
+      "Magic Paw Wings Cosmetics Self",
+      "Magic Paw Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Magic Paw Helmet",
+    "Magic Paw Boots",
+    "Magic Paw Chestplate",
+    "Magic Paw Helmet",
+    "Magic Paw Leggings",
+    "Magic Paw Chest",
+    "Magic Paw Key"
+   ],
+   "primary_mainhand": "models/set-magic-paw/axe.json",
+   "primary_offhand": "models/set-magic-paw/shield.json",
+   "primary_back": "models/set-magic-paw/wings.json"
+  },
+  "set-moondark": {
+   "items": [
+    {
+     "key": "set-moondark:axe",
+     "slot": "mainhand",
+     "label": "Moondark Axe",
+     "model": "models/set-moondark/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-moondark:battle_axe",
+     "slot": "mainhand",
+     "label": "Moondark Battle Axe",
+     "model": "models/set-moondark/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-moondark:bow",
+     "slot": "mainhand",
+     "label": "Moondark Bow",
+     "model": "models/set-moondark/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-moondark:crossbow",
+     "slot": "mainhand",
+     "label": "Moondark Crossbow",
+     "model": "models/set-moondark/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-moondark:hoe",
+     "slot": "mainhand",
+     "label": "Moondark Hoe",
+     "model": "models/set-moondark/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-moondark:pickaxe",
+     "slot": "mainhand",
+     "label": "Moondark Pickaxe",
+     "model": "models/set-moondark/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-moondark:shield",
+     "slot": "offhand",
+     "label": "Moondark Shield",
+     "model": "models/set-moondark/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-moondark:shovel",
+     "slot": "mainhand",
+     "label": "Moondark Shovel",
+     "model": "models/set-moondark/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-moondark:sickle",
+     "slot": "mainhand",
+     "label": "Moondark Sickle",
+     "model": "models/set-moondark/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-moondark:spear",
+     "slot": "mainhand",
+     "label": "Moondark Spear",
+     "model": "models/set-moondark/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-moondark:staff",
+     "slot": "mainhand",
+     "label": "Moondark Staff",
+     "model": "models/set-moondark/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-moondark:sword",
+     "slot": "mainhand",
+     "label": "Moondark Sword",
+     "model": "models/set-moondark/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-moondark:wings",
+     "slot": "back",
+     "label": "Moondark Wings",
+     "model": "models/set-moondark/wings.json",
+     "sourceFile": "wings.json"
+    }
+   ],
+   "unsupported": [
+    "Moondark Boots",
+    "Moondark Chestplate",
+    "Moondark Helmet",
+    "Moondark Leggings",
+    "Moondark Fishing Rod",
+    "Moondark Chest",
+    "Moondark Key"
+   ],
+   "primary_mainhand": "models/set-moondark/axe.json",
+   "primary_offhand": "models/set-moondark/shield.json",
+   "primary_back": "models/set-moondark/wings.json"
+  },
+  "set-soul-skull": {
+   "items": [
+    {
+     "key": "set-soul-skull:axe",
+     "slot": "mainhand",
+     "label": "Soul Skull Axe",
+     "model": "models/set-soul-skull/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-soul-skull:battle_axe",
+     "slot": "mainhand",
+     "label": "Soul Skull Battle Axe",
+     "model": "models/set-soul-skull/battle_axe.json",
+     "sourceFile": "battle_axe.json"
+    },
+    {
+     "key": "set-soul-skull:bow",
+     "slot": "mainhand",
+     "label": "Soul Skull Bow",
+     "model": "models/set-soul-skull/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-soul-skull:crossbow",
+     "slot": "mainhand",
+     "label": "Soul Skull Crossbow",
+     "model": "models/set-soul-skull/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-soul-skull:hoe",
+     "slot": "mainhand",
+     "label": "Soul Skull Hoe",
+     "model": "models/set-soul-skull/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-soul-skull:pickaxe",
+     "slot": "mainhand",
+     "label": "Soul Skull Pickaxe",
+     "model": "models/set-soul-skull/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-soul-skull:shield",
+     "slot": "offhand",
+     "label": "Soul Skull Shield",
+     "model": "models/set-soul-skull/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-soul-skull:shovel",
+     "slot": "mainhand",
+     "label": "Soul Skull Shovel",
+     "model": "models/set-soul-skull/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-soul-skull:sickle",
+     "slot": "mainhand",
+     "label": "Soul Skull Sickle",
+     "model": "models/set-soul-skull/sickle.json",
+     "sourceFile": "sickle.json"
+    },
+    {
+     "key": "set-soul-skull:spear",
+     "slot": "mainhand",
+     "label": "Soul Skull Spear",
+     "model": "models/set-soul-skull/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-soul-skull:staff",
+     "slot": "mainhand",
+     "label": "Soul Skull Staff",
+     "model": "models/set-soul-skull/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-soul-skull:sword",
+     "slot": "mainhand",
+     "label": "Soul Skull Sword",
+     "model": "models/set-soul-skull/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-soul-skull:wings",
+     "slot": "back",
+     "label": "Soul Skull Wings",
+     "model": "models/set-soul-skull/wings.json",
+     "sourceFile": "wings.json",
+     "aliases": [
+      "Soul Skull Wings Cosmetics",
+      "Soul Skull Wings Cosmetics Normal 2",
+      "Soul Skull Wings Cosmetics Self",
+      "Soul Skull Wings Cosmetics Self 2"
+     ]
+    }
+   ],
+   "unsupported": [
+    "Soul Skull Boots",
+    "Soul Skull Chestplate",
+    "Soul Skull Helmet",
+    "Soul Skull Leggings",
+    "Soul Skull Chest",
+    "Soul Skull Fishingrod",
+    "Soul Skull Key"
+   ],
+   "primary_mainhand": "models/set-soul-skull/axe.json",
+   "primary_offhand": "models/set-soul-skull/shield.json",
+   "primary_back": "models/set-soul-skull/wings.json"
+  },
+  "set-thunderbolt": {
+   "items": [
+    {
+     "key": "set-thunderbolt:axe",
+     "slot": "mainhand",
+     "label": "Thunderbolt Axe",
+     "model": "models/set-thunderbolt/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-thunderbolt:bow",
+     "slot": "mainhand",
+     "label": "Thunderbolt Bow",
+     "model": "models/set-thunderbolt/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-thunderbolt:fishing_rod",
+     "slot": "mainhand",
+     "label": "Thunderbolt Fishing Rod",
+     "model": "models/set-thunderbolt/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-thunderbolt:hammer",
+     "slot": "mainhand",
+     "label": "Thunderbolt Hammer",
+     "model": "models/set-thunderbolt/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-thunderbolt:hoe",
+     "slot": "mainhand",
+     "label": "Thunderbolt Hoe",
+     "model": "models/set-thunderbolt/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-thunderbolt:pickaxe",
+     "slot": "mainhand",
+     "label": "Thunderbolt Pickaxe",
+     "model": "models/set-thunderbolt/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-thunderbolt:scythe",
+     "slot": "mainhand",
+     "label": "Thunderbolt Scythe",
+     "model": "models/set-thunderbolt/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-thunderbolt:shield",
+     "slot": "offhand",
+     "label": "Thunderbolt Shield",
+     "model": "models/set-thunderbolt/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-thunderbolt:shovel",
+     "slot": "mainhand",
+     "label": "Thunderbolt Shovel",
+     "model": "models/set-thunderbolt/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-thunderbolt:spear",
+     "slot": "mainhand",
+     "label": "Thunderbolt Spear",
+     "model": "models/set-thunderbolt/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-thunderbolt:sword",
+     "slot": "mainhand",
+     "label": "Thunderbolt Sword",
+     "model": "models/set-thunderbolt/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-thunderbolt:wings",
+     "slot": "back",
+     "label": "Thunderbolt Wings",
+     "model": "models/set-thunderbolt/wings.json",
+     "sourceFile": "wings.json"
+    }
+   ],
+   "unsupported": [
+    "thunderbolt Boots",
+    "thunderbolt Chestplate",
+    "Thunderbolt Crown",
+    "thunderbolt Leggings",
+    "Thunderbolt Chest",
+    "Thunderbolt Chest Opening",
+    "Thunderbolt Key"
+   ],
+   "primary_mainhand": "models/set-thunderbolt/axe.json",
+   "primary_offhand": "models/set-thunderbolt/shield.json",
+   "primary_back": "models/set-thunderbolt/wings.json"
+  },
+  "set-twilight-of-ender": {
+   "items": [],
+   "unsupported": [
+    "Twilight of Ender Hat",
+    "Twilight of Ender Wing",
+    "Twilight of Ender Boots",
+    "Twilight of Ender Chestplate",
+    "Twilight of Ender Helmet",
+    "Twilight of Ender Leggings",
+    "Twilight of Ender Axe",
+    "Twilight of Ender Bow",
+    "Twilight of Ender Crossbow",
+    "Twilight of Ender Dagger",
+    "Twilight of Ender Hammer",
+    "Twilight of Ender Rapier Sword",
+    "Twilight of Ender Scythe",
+    "Twilight of Ender Shield",
+    "Twilight of Ender Spear",
+    "Twilight of Ender Staff",
+    "Twilight of Ender Sword",
+    "Twilight of Ender Trident",
+    "Twilight of Ender Fishing Rod",
+    "Twilight of Ender Hoe",
+    "Twilight of Ender Pickaxe",
+    "Twilight of Ender Shovel",
+    "Twilight of Ender Chest",
+    "Twilight of Ender Key"
+   ]
+  },
+  "set-unicorn-cosmetics": {
+   "items": [
+    {
+     "key": "set-unicorn-cosmetics:backpack",
+     "slot": "back",
+     "label": "Unicorn Backpack",
+     "model": "models/set-unicorn-cosmetics/backpack.json",
+     "sourceFile": "unicorn_backpack.json",
+     "aliases": [
+      "Unicorn Backpack Dyeable",
+      "Unicorn Backpack Thirdperson",
+      "Unicorn Backpack Thirdperson Dyeable",
+      "Unicorn Backpack Thirdperson Self",
+      "Unicorn Backpack Thirdperson Self Dyeable"
+     ]
+    },
+    {
+     "key": "set-unicorn-cosmetics:balloon",
+     "slot": "balloon",
+     "label": "Unicorn Balloon",
+     "model": "models/set-unicorn-cosmetics/balloon.json",
+     "sourceFile": "unicorn_balloon.json",
+     "aliases": [
+      "Unicorn Balloon Dyeable"
+     ]
+    },
+    {
+     "key": "set-unicorn-cosmetics:hat",
+     "slot": "head",
+     "label": "Unicorn Hat",
+     "model": "models/set-unicorn-cosmetics/hat.json",
+     "sourceFile": "unicorn_hat.json",
+     "aliases": [
+      "Unicorn Hat Dyeable"
+     ]
+    },
+    {
+     "key": "set-unicorn-cosmetics:staff",
+     "slot": "mainhand",
+     "label": "Unicorn Staff",
+     "model": "models/set-unicorn-cosmetics/staff.json",
+     "sourceFile": "unicorn_staff.json",
+     "aliases": [
+      "Unicorn Staff Dyeable"
+     ]
+    }
+   ],
+   "unsupported": [],
+   "primary_back": "models/set-unicorn-cosmetics/backpack.json",
+   "primary_balloon": "models/set-unicorn-cosmetics/balloon.json",
+   "primary_head": "models/set-unicorn-cosmetics/hat.json",
+   "primary_mainhand": "models/set-unicorn-cosmetics/staff.json"
+  },
+  "set-abyssal-knight": {
+   "items": [
+    {
+     "key": "set-abyssal-knight:axe",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Axe",
+     "model": "models/set-abyssal-knight/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-abyssal-knight:bow",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Bow",
+     "model": "models/set-abyssal-knight/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-abyssal-knight:crossbow",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Crossbow",
+     "model": "models/set-abyssal-knight/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-abyssal-knight:dagger",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Dagger",
+     "model": "models/set-abyssal-knight/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-abyssal-knight:fishing_rod",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Fishing Rod",
+     "model": "models/set-abyssal-knight/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-abyssal-knight:hammer",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Hammer",
+     "model": "models/set-abyssal-knight/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-abyssal-knight:hat",
+     "slot": "head",
+     "label": "Abyssal Knight Hat",
+     "model": "models/set-abyssal-knight/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-abyssal-knight:hoe",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Hoe",
+     "model": "models/set-abyssal-knight/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-abyssal-knight:pickaxe",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Pickaxe",
+     "model": "models/set-abyssal-knight/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-abyssal-knight:rapier_sword",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Rapier Sword",
+     "model": "models/set-abyssal-knight/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-abyssal-knight:scythe",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Scythe",
+     "model": "models/set-abyssal-knight/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-abyssal-knight:shield",
+     "slot": "offhand",
+     "label": "Abyssal Knight Shield",
+     "model": "models/set-abyssal-knight/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-abyssal-knight:shovel",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Shovel",
+     "model": "models/set-abyssal-knight/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-abyssal-knight:spear",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Spear",
+     "model": "models/set-abyssal-knight/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-abyssal-knight:staff",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Staff",
+     "model": "models/set-abyssal-knight/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-abyssal-knight:sword",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Sword",
+     "model": "models/set-abyssal-knight/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-abyssal-knight:trident",
+     "slot": "mainhand",
+     "label": "Abyssal Knight Trident",
+     "model": "models/set-abyssal-knight/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-abyssal-knight:wing",
+     "slot": "back",
+     "label": "Abyssal Knight Wing",
+     "model": "models/set-abyssal-knight/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-abyssal-knight:wing_1",
+     "slot": "back",
+     "label": "Abyssal Knight Wing 1",
+     "model": "models/set-abyssal-knight/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [],
+   "primary_mainhand": "models/set-abyssal-knight/axe.json",
+   "primary_head": "models/set-abyssal-knight/hat.json",
+   "primary_offhand": "models/set-abyssal-knight/shield.json",
+   "primary_back": "models/set-abyssal-knight/wing.json"
+  },
+  "set-frostbite": {
+   "items": [
+    {
+     "key": "set-frostbite:axe",
+     "slot": "mainhand",
+     "label": "Frostbite Axe",
+     "model": "models/set-frostbite/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-frostbite:bow",
+     "slot": "mainhand",
+     "label": "Frostbite Bow",
+     "model": "models/set-frostbite/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-frostbite:crossbow",
+     "slot": "mainhand",
+     "label": "Frostbite Crossbow",
+     "model": "models/set-frostbite/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-frostbite:dagger",
+     "slot": "mainhand",
+     "label": "Frostbite Dagger",
+     "model": "models/set-frostbite/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-frostbite:fishing_rod",
+     "slot": "mainhand",
+     "label": "Frostbite Fishing Rod",
+     "model": "models/set-frostbite/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-frostbite:hammer",
+     "slot": "mainhand",
+     "label": "Frostbite Hammer",
+     "model": "models/set-frostbite/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-frostbite:hat",
+     "slot": "head",
+     "label": "Frostbite Hat",
+     "model": "models/set-frostbite/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-frostbite:hoe",
+     "slot": "mainhand",
+     "label": "Frostbite Hoe",
+     "model": "models/set-frostbite/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-frostbite:pickaxe",
+     "slot": "mainhand",
+     "label": "Frostbite Pickaxe",
+     "model": "models/set-frostbite/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-frostbite:rapier_sword",
+     "slot": "mainhand",
+     "label": "Frostbite Rapier Sword",
+     "model": "models/set-frostbite/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-frostbite:scythe",
+     "slot": "mainhand",
+     "label": "Frostbite Scythe",
+     "model": "models/set-frostbite/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-frostbite:shield",
+     "slot": "offhand",
+     "label": "Frostbite Shield",
+     "model": "models/set-frostbite/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-frostbite:shovel",
+     "slot": "mainhand",
+     "label": "Frostbite Shovel",
+     "model": "models/set-frostbite/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-frostbite:spear",
+     "slot": "mainhand",
+     "label": "Frostbite Spear",
+     "model": "models/set-frostbite/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-frostbite:staff",
+     "slot": "mainhand",
+     "label": "Frostbite Staff",
+     "model": "models/set-frostbite/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-frostbite:sword",
+     "slot": "mainhand",
+     "label": "Frostbite Sword",
+     "model": "models/set-frostbite/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-frostbite:trident",
+     "slot": "mainhand",
+     "label": "Frostbite Trident",
+     "model": "models/set-frostbite/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-frostbite:wing",
+     "slot": "back",
+     "label": "Frostbite Wing",
+     "model": "models/set-frostbite/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-frostbite:wing_1",
+     "slot": "back",
+     "label": "Frostbite Wing 1",
+     "model": "models/set-frostbite/wing_1.json",
+     "sourceFile": "wing_1.json"
+    }
+   ],
+   "unsupported": [],
+   "primary_mainhand": "models/set-frostbite/axe.json",
+   "primary_head": "models/set-frostbite/hat.json",
+   "primary_offhand": "models/set-frostbite/shield.json",
+   "primary_back": "models/set-frostbite/wing.json"
+  },
+  "set-parasitic-roots": {
+   "items": [
+    {
+     "key": "set-parasitic-roots:axe",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Axe",
+     "model": "models/set-parasitic-roots/axe.json",
+     "sourceFile": "axe.json"
+    },
+    {
+     "key": "set-parasitic-roots:bow",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Bow",
+     "model": "models/set-parasitic-roots/bow.json",
+     "sourceFile": "bow.json"
+    },
+    {
+     "key": "set-parasitic-roots:crossbow",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Crossbow",
+     "model": "models/set-parasitic-roots/crossbow.json",
+     "sourceFile": "crossbow.json"
+    },
+    {
+     "key": "set-parasitic-roots:dagger",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Dagger",
+     "model": "models/set-parasitic-roots/dagger.json",
+     "sourceFile": "dagger.json"
+    },
+    {
+     "key": "set-parasitic-roots:fishing_rod",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Fishing Rod",
+     "model": "models/set-parasitic-roots/fishing_rod.json",
+     "sourceFile": "fishing_rod.json"
+    },
+    {
+     "key": "set-parasitic-roots:hammer",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Hammer",
+     "model": "models/set-parasitic-roots/hammer.json",
+     "sourceFile": "hammer.json"
+    },
+    {
+     "key": "set-parasitic-roots:hat",
+     "slot": "head",
+     "label": "Parasitic Roots Hat",
+     "model": "models/set-parasitic-roots/hat.json",
+     "sourceFile": "hat.json"
+    },
+    {
+     "key": "set-parasitic-roots:hoe",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Hoe",
+     "model": "models/set-parasitic-roots/hoe.json",
+     "sourceFile": "hoe.json"
+    },
+    {
+     "key": "set-parasitic-roots:pickaxe",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Pickaxe",
+     "model": "models/set-parasitic-roots/pickaxe.json",
+     "sourceFile": "pickaxe.json"
+    },
+    {
+     "key": "set-parasitic-roots:rapier_sword",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Rapier Sword",
+     "model": "models/set-parasitic-roots/rapier_sword.json",
+     "sourceFile": "rapier_sword.json"
+    },
+    {
+     "key": "set-parasitic-roots:scythe",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Scythe",
+     "model": "models/set-parasitic-roots/scythe.json",
+     "sourceFile": "scythe.json"
+    },
+    {
+     "key": "set-parasitic-roots:shield",
+     "slot": "offhand",
+     "label": "Parasitic Roots Shield",
+     "model": "models/set-parasitic-roots/shield.json",
+     "sourceFile": "shield.json"
+    },
+    {
+     "key": "set-parasitic-roots:shovel",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Shovel",
+     "model": "models/set-parasitic-roots/shovel.json",
+     "sourceFile": "shovel.json"
+    },
+    {
+     "key": "set-parasitic-roots:spear",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Spear",
+     "model": "models/set-parasitic-roots/spear.json",
+     "sourceFile": "spear.json"
+    },
+    {
+     "key": "set-parasitic-roots:staff",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Staff",
+     "model": "models/set-parasitic-roots/staff.json",
+     "sourceFile": "staff.json"
+    },
+    {
+     "key": "set-parasitic-roots:sword",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Sword",
+     "model": "models/set-parasitic-roots/sword.json",
+     "sourceFile": "sword.json"
+    },
+    {
+     "key": "set-parasitic-roots:trident",
+     "slot": "mainhand",
+     "label": "Parasitic Roots Trident",
+     "model": "models/set-parasitic-roots/trident.json",
+     "sourceFile": "trident.json"
+    },
+    {
+     "key": "set-parasitic-roots:wing",
+     "slot": "back",
+     "label": "Parasitic Roots Wing",
+     "model": "models/set-parasitic-roots/wing.json",
+     "sourceFile": "wing.json"
+    },
+    {
+     "key": "set-parasitic-roots:wing_1",
+     "slot": "back",
+     "label": "Parasitic Roots Wing 1",
+     "model": "models/set-parasitic-roots/wing_1.json",
+     "sourceFile": "wing_1.json"
+    },
+    {
+     "key": "set-parasitic-roots:winged_helm",
+     "slot": "back",
+     "label": "Parasitic Roots Winged Helm",
+     "model": "models/set-parasitic-roots/winged_helm.json",
+     "sourceFile": "winged_helm.json"
+    }
+   ],
+   "unsupported": [],
+   "primary_mainhand": "models/set-parasitic-roots/axe.json",
+   "primary_head": "models/set-parasitic-roots/hat.json",
+   "primary_offhand": "models/set-parasitic-roots/shield.json",
+   "primary_back": "models/set-parasitic-roots/wing.json"
+  },
+  "set-steampunk": {
+   "items": [],
+   "unsupported": []
+  }
+ },
+ "armor": {
+  "set-starlight": {
+   "layer1": "armor/set-starlight/starlight_armor_layer_1.png",
+   "layer2": "armor/set-starlight/starlight_armor_layer_2.png"
+  },
+  "set-voidtech": {
+   "layer1": "armor/set-voidtech/voidtech_packarmor_1.png",
+   "layer2": "armor/set-voidtech/voidtech_packarmor_2.png"
+  },
+  "set-demon-lord": {
+   "layer1": "armor/set-demon-lord/demon_lord_armor_layer_1.png",
+   "layer2": "armor/set-demon-lord/demon_lord_armor_layer_2.png"
+  },
+  "set-radiance": {
+   "layer1": "armor/set-radiance/radiance_armor_layer_1.png",
+   "layer2": "armor/set-radiance/radiance_armor_layer_2.png"
+  },
+  "set-cardael": {
+   "layer1": "armor/set-cardael/plny_cardael_set_armor_layer_1.png",
+   "layer2": "armor/set-cardael/plny_cardael_set_armor_layer_2.png"
+  },
+  "set-mariposa-requiem": {
+   "layer1": "armor/set-mariposa-requiem/mariposa_requiem_armor_layer_1.png",
+   "layer2": "armor/set-mariposa-requiem/mariposa_requiem_armor_layer_2.png"
+  },
+  "set-phoenix-mecha-sovereign": {
+   "layer1": "armor/set-phoenix-mecha-sovereign/phoenixmechasovereign_armor_layer_1.png",
+   "layer2": "armor/set-phoenix-mecha-sovereign/phoenixmechasovereign_armor_layer_2.png"
+  },
+  "set-voidfang-paragon": {
+   "layer1": "armor/set-voidfang-paragon/voidfang_paragon_armor_layer_1.png",
+   "layer2": "armor/set-voidfang-paragon/voidfang_paragon_armor_layer_2.png"
+  },
+  "set-valentine": {
+   "layer1": "armor/set-valentine/valentine_armor_layer_1.png",
+   "layer2": "armor/set-valentine/valentine_armor_layer_2.png"
+  },
+  "set-aetherburn": {
+   "layer1": "armor/set-aetherburn/aetherburn_armor_layer_1.png",
+   "layer2": "armor/set-aetherburn/aetherburn_armor_layer_2.png"
+  },
+  "set-oni-no-noroi": {
+   "layer1": "armor/set-oni-no-noroi/oni_no_noroi_armor_layer_1.png",
+   "layer2": "armor/set-oni-no-noroi/oni_no_noroi_armor_layer_2.png"
+  },
+  "set-frostfang-mecha-imperium": {
+   "layer1": "armor/set-frostfang-mecha-imperium/frostfang_mecha_imperium_armor_layer_1.png",
+   "layer2": "armor/set-frostfang-mecha-imperium/frostfang_mecha_imperium_armor_layer_2.png"
+  },
+  "set-celestial-fox-arsenal": {
+   "layer1": "armor/set-celestial-fox-arsenal/celestial_fox_arsenal_armor_layer_1.png",
+   "layer2": "armor/set-celestial-fox-arsenal/celestial_fox_arsenal_armor_layer_2.png"
+  },
+  "set-moonveil-fairy": {
+   "layer1": "armor/set-moonveil-fairy/moonveil_fairy_set_armor_layer_1.png",
+   "layer2": "armor/set-moonveil-fairy/moonveil_fairy_set_armor_layer_2.png"
+  },
+  "set-bloodrose-vampire": {
+   "layer1": "armor/set-bloodrose-vampire/bloodrose_vampire_armor_layer_1.png",
+   "layer2": "armor/set-bloodrose-vampire/bloodrose_vampire_armor_layer_2.png"
+  },
+  "set-chronicles": {
+   "layer1": "armor/set-chronicles/chronicles_set_layer_1.png",
+   "layer2": "armor/set-chronicles/chronicles_set_layer_2.png"
+  },
+  "set-cosmo": {
+   "layer1": "armor/set-cosmo/cosmo_pack_armor_layer_1.png",
+   "layer2": "armor/set-cosmo/cosmo_pack_armor_layer_2.png"
+  },
+  "set-eagle-ascendant": {
+   "layer1": "armor/set-eagle-ascendant/eagle_ascendant_armor_layer_1.png",
+   "layer2": "armor/set-eagle-ascendant/eagle_ascendant_armor_layer_2.png"
+  },
+  "set-eternal-bones": {
+   "layer1": "armor/set-eternal-bones/plny_eternal_bones_set_armor_layer_1.png",
+   "layer2": "armor/set-eternal-bones/plny_eternal_bones_set_armor_layer_2.png"
+  },
+  "set-furnace-gearworks": {
+   "layer1": "armor/set-furnace-gearworks/furnace__armor_layer_1.png",
+   "layer2": "armor/set-furnace-gearworks/furnace__armor_layer_2.png"
+  },
+  "set-moondark": {
+   "layer1": "armor/set-moondark/moondark_armor_layer_1.png",
+   "layer2": "armor/set-moondark/moondark_armor_layer_2.png"
+  },
+  "set-soul-skull": {
+   "layer1": "armor/set-soul-skull/soul_skull_armor_layer_1.png",
+   "layer2": "armor/set-soul-skull/soul_skull_armor_layer_2.png"
+  },
+  "set-abyssal-knight": {
+   "layer1": "armor/set-abyssal-knight/abyssal_knightarmor_layer_1.png",
+   "layer2": "armor/set-abyssal-knight/abyssal_knightarmor_layer_2.png"
+  },
+  "set-frostbite": {
+   "layer1": "armor/set-frostbite/frostbite_armor_layer_1.png",
+   "layer2": "armor/set-frostbite/frostbite_armor_layer_2.png"
+  },
+  "set-parasitic-roots": {
+   "layer1": "armor/set-parasitic-roots/parasitic_roots_armor_layer_1.png",
+   "layer2": "armor/set-parasitic-roots/parasitic_roots_armor_layer_2.png"
+  }
+ }
+}

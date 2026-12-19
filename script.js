@@ -8,6 +8,20 @@
   const year = $('#year');
   if (year) year.textContent = new Date().getFullYear();
 
+  /* Era announcement (landing page): remember dismissal per browser. */
+  const eraBanner = $('#new-era');
+  const eraDismiss = $('[data-era-dismiss]');
+  const ERA_KEY = 'dicesmp:era-announcement-dismissed:v1';
+  if (eraBanner) {
+    try {
+      if (window.localStorage.getItem(ERA_KEY)) eraBanner.hidden = true;
+    } catch (error) { /* storage unavailable — banner just stays visible */ }
+    eraDismiss?.addEventListener('click', () => {
+      eraBanner.hidden = true;
+      try { window.localStorage.setItem(ERA_KEY, '1'); } catch (error) { /* ignore */ }
+    });
+  }
+
   /* ---------------------------------------------------------------------
      Page entrance: never hold the page hostage waiting for large images.
      --------------------------------------------------------------------- */
